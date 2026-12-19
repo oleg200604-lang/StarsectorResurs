@@ -1205,6 +1205,30 @@
 			"options": "contact_declineBarNoContinue:Продовжити",
 			"text": "Важлива персона дивиться на вас, обурена вашими манерами. Позаду бармен щосили стримує усмішку. Відверто зіткнувшись із вами, добре вдягнений $manOrWoman, здається, геть розгубився. $HisOrHer рот відкривається, тоді закривається, знову відкривається — а потім $heOrShe зривається й вибігає з бару. Ваші вуха встигають звикнути до відносно тихого гомону закладу, аж раптом інші відвідувачі вибухають вигуками й оплесками."
 		},
+		"MCBShowBounty": {
+			"options": "mcb_showIntel:Продовжити"
+		},
+		"MCBShowBountyBar": {
+			"options": "mcb_showIntelBar:Продовжити"
+		},
+		"MCBShowBountyShowShips": {
+			"options": "contact_accept:Прийнятиcontact_decline:Відмовитисяmcb_showOptions:Розпитати про іншу ціль"
+		},
+		"MCBShowBountyShowShipsBar": {
+			"options": "contact_acceptBar:Прийнятиcontact_declineBarNoContinue:Відмовитисяmcb_showOptionsBar:Розпитати про іншу ціль"
+		},
+		"ucbShowBounty": {
+			"options": "ucb_showIntel:Продовжити"
+		},
+		"ucbShowBountyBar": {
+			"options": "ucb_showIntelBar:Продовжити"
+		},
+		"ucbShowBountyShowShips": {
+			"options": "contact_accept:Прийнятиcontact_decline:Відмовитисяucb_showOptions:Розпитати про іншу ціль"
+		},
+		"ucbShowBountyShowShipsBar": {
+			"options": "contact_acceptBar:Прийнятиcontact_declineBarNoContinue:Відмовитисяucb_showOptionsBar:Розпитати про іншу ціль"
+		},
 		"smug_checkCompletion": {
 			"options": "smug_deliverContinue:Продовжити"
 		},
