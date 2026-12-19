@@ -122,6 +122,19 @@ def build(src):
         rows = read_csv(src_path)
         hdr = rows[0]
         id_idx = hdr.index("id")
+        script_idx = hdr.index("script")
+        fixed_commands = 0
+        for row in rows[1:]:
+            if len(row) > script_idx and row[script_idx]:
+                fixed = row[script_idx].replace(
+                    "ShowDefaultVisualPrintDescription",
+                    "ShowDefaultVisual PrintDescription",
+                )
+                if fixed != row[script_idx]:
+                    row[script_idx] = fixed
+                    fixed_commands += 1
+        if fixed_commands:
+            print("{}: виправлено склеєних команд {}".format(file_key, fixed_commands))
         translations = table.get(file_key, {})
         source_ids = {row[id_idx] for row in rows[1:] if len(row) > id_idx and row[id_idx]}
         for unknown_id in translations.keys() - source_ids:
