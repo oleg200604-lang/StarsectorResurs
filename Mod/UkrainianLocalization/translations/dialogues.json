@@ -1448,6 +1448,159 @@
 		},
 		"DardanKatoDefaultGreeting2": {
 			"text": "„Уже закінчили? Я дуже зайнятий“. Като хмуриться, коли його планшет дзенькає."
+		},
+		"lkeChalcedonPWgreetRaid": {
+			"text": "Зв'язок мерехтить, а тоді стабілізується; перед вами з'являється $personPost."
+		},
+		"lkeChalcedonQMgreetRaid": {
+			"text": "Зображення зв'язку шумить і мерехтить, аж поки нарешті не стабілізується; перед вами з'являється $personPost."
+		},
+		"lkeChalcedonAdminGreet": {
+			"text": "Зв'язок встановлюється напрочуд швидко; перед вами з'являється $personPost."
+		},
+		"lkeChalcedonPWignore": {
+			"text": "Зв'язок мерехтить, але встановити його не вдається. Схоже, вас поки що ігнорують."
+		},
+		"lkeChalcedonQMignore": {
+			"text": "Зв'язок мерехтить, але встановити його не вдається. Схоже, вас поки що ігнорують."
+		},
+		"lkeChalcedonAdminIgnore": {
+			"text": "Зв'язок мерехтить, але встановити його не вдається. Схоже, вас поки що ігнорують."
+		},
+		"psi_pilotGreeting": {
+			"text": "$personName оцінливо оглядає вас. Ви дивитеся у відповідь і помічаєте: навіть на екрані $personFirstName виглядає значно краще відремонтованим, ніж його товариш із екіпажу космічного мандрівника. $HeOrShe майже має природний вигляд. „Отже, — каже $heOrShe, — ви знаєте цю історію“. $HeOrShe зітхає й тихо додає: „Якби той старий буркун-космічник умів тримати язик за зубами...“ „Та мені байдуже, де ви шукатимете пригод. І попереджаю безкоштовно: ви не перші, хто мене розшукує. Скільки для вас коштує координата цієї планети?“"
+		},
+		"psi_pilotGreetingTalkedTo": {
+			"text": "„А, ви повернулися. Готові поговорити про кредити?“"
+		},
+		"kp100k": {
+			"options": "1:kpGift100k:Сто тисяч кредитів"
+		},
+		"kp1mil": {
+			"options": "10:kpGift1mil:Один мільйон кредитів"
+		},
+		"kpLeonidas": {
+			"options": "5:kpLeonidas_sel:Тіло Леонідаса, клона Філіпа Андради, що перебуває у кріосні"
+		},
+		"kpLobster": {
+			"options": "10:kpLobster:Тисяча вольтурнських омарів"
+		},
+		"kpOmega": {
+			"options": "10:kpOmega:$foundWeaponName — величний двигун руйнування"
+		},
+		"kpHamatsu": {
+			"options": "10:kpHamatsu:„Хамацу“, корабель, що має велику сентиментальну цінність для Каллісто Ібрагім"
+		},
+		"kpZiggurat": {
+			"options": "10:kpZiggurat:Зореліт класу „Зіґґурат“ — єдиний у своєму роді"
+		},
+		"kpRemnantCap": {
+			"options": "10:kpRemnantCap:$foundShipName, корабель класу $foundShipClass"
+		},
+		"kpDroneReplicator": {
+			"options": "10:kpDroneReplicator:Реплікатор бойових дронів часів Домініону"
+		},
+		"kpDealmaker": {
+			"options": "10:kpDealmaker:Голографічний комплекс „Діловець“ часів Домініону, придатний для медичних експериментів"
+		},
+		"kpCorruptedForge": {
+			"options": "10:kpCorruptedForge:Пошкоджена нанокузня часів Домініону"
+		},
+		"kpPlanetkiller": {
+			"options": "10:kpPlanetkiller:Планеторуйнівник часів Домініону"
+		},
+		"kpPristineForge": {
+			"options": "10:kpPristineForge:Неушкоджена нанокузня часів Домініону — справжня рідкість"
+		},
+		"kpFusionLamp": {
+			"options": "10:kpFusionLamp:Орбітальна термоядерна лампа"
+		},
+		"kpShipBP": {
+			"options": "10:kpShipBP:$foundShipBPName"
+		},
+		"kpContact": {
+			"options": "10:kpContact:Компрометувальні відомості про $foundContactName, $foundContactFaction $foundContactPost і довірену особу"
+		},
+		"kpFavor": {
+			"options": "1000:kpGiftFavor:Послуга на її вибір у будь-який час у майбутньому"
+		},
+		"kpGiftsLeave": {
+			"options": "1001:kpLeave:„Піду й поміркую, який подарунок личить піратській королеві“"
+		},
+		"LOCRLFmissionFoundOpt": {
+			"options": "locrlf_sayLookingFor:Мене найняв агент Церкви, щоб знайти вас."
+		},
+		"LOCRLFmissionBringNews": {
+			"options": "locrlf_bringNews:Я передам звістку про вас своєму контакту в Церкві."
+		},
+		"LOCRLFmissionBringNewsMaybe": {
+			"options": "locrlf_bringNewsPath:Можу передати звістку про вас своєму контакту в Церкві..."
+		},
+		"LOCRLaskWhatDoingOpt": {
+			"options": "locrl_askWhatDoing:Що ви робите тут, на околиці?"
+		},
+		"LOCRLsayLuddicOpt": {
+			"options": "locrl_sayPather:Як можете приповзти назад до Церкви, коли є праведніший Шлях?"
+		},
+		"LOCRLsayChurchOpt": {
+			"options": "locrl_sayChurch:Ви далеко збилися зі шляху, $brotherOrSister, та Церква милосердна."
+		},
+		"LOCRLhubAskHowManyOpt": {
+			"options": "locrl_askHowMany:Скільки вас потребує перевезення?"
+		},
+		"LOCRLhubAskPaymentOpt": {
+			"options": "locrl_askPayment:Ви можете заплатити за перевезення?"
+		},
+		"LOCRLhubOfferTransportOpt": {
+			"options": "locrl_offerTransport:Запропонувати перевезти їх на світ Церкви Людда"
+		},
+		"LOCRLhubOfferTransportChurchOpt": {
+			"options": "locrl_offerTransportChurch:Перевезти їх на світ Церкви Людда, щоб заслужити прощення"
+		},
+		"LOCRLhubOfferTransportPathOpt": {
+			"options": "locrl_offerTransportPath:Перевезти їх до Шляху Людда, щоб почати спочатку"
+		},
+		"LOCRLFhubLeaveThemMission": {
+			"options": "cutCommLinkNoText:Залишити їх Церкві"
+		},
+		"LOCRLhubCutCommsOpt": {
+			"options": "cutCommLinkNoText:Вигадати відмовку й обірвати зв'язок"
+		},
+		"LOCRPhubAskWhyHere": {
+			"options": "locrp_whyAreYouHere:Що ви робите на цій... скелі?"
+		},
+		"LOCRPhubAskArePirate": {
+			"options": "locrp_areYouPirates:Ви пірати?"
+		},
+		"LOCRPhubAskFenius": {
+			"options": "locrp_whoIsFenius:То хто такий Феніус?"
+		},
+		"LOCRPhubAskMarlowe": {
+			"options": "locrp_whoIsMarlowe:То хто такий Марлоу?"
+		},
+		"LOCRPhubLuddicCorrection": {
+			"options": "locrp_luddicCorrection:Правильно — „віряни Людда“, а не „люддитчики“."
+		},
+		"LOCRPhubAskTreasure": {
+			"options": "locrp_askTreasure:Розкажіть про скарб старого Марлоу."
+		},
+		"LOCRPhubOfferToPrison": {
+			"options": "locrp_offerToPrison:Запропонувати перевезти їх... до в'язниці"
+		},
+		"LOCRPhubOfferToPrison2": {
+			"options": "locrp_offerToPrison2:Щодо в'язниці: я не питаю, а кажу."
+		},
+		"LOCRPhubOfferToPirate": {
+			"options": "locrp_offerToPirate:Запропонувати перевезти їх на піратський світ"
+		},
+		"LOCRPhubOfferToPirateLie": {
+			"options": "locrp_offerToPirateLie:Запропонувати перевезти їх на піратський світ (збрехати)"
+		},
+		"LOCRPhubOfferToColony": {
+			"options": "locrp_offerWork:Запропонувати їм місце у власному флоті"
+		},
+		"LOCRPhubCutComms": {
+			"options": "100:cutCommLink:Обірвати зв'язок"
 		}
 	},
 	"rules/askoniaCrisis2.csv": {}
