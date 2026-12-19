@@ -2884,6 +2884,21 @@
 		"buyHTDataNeverMindSelVillain": {
 			"text": "„Шкода“, — каже $heOrShe. — „Будьте тут обережні, а то привиди вас з'їдять“."
 		},
+		"TTCR_BountyHunterOptionsButDer": {
+			"options": "ttcrBH_but:„Не потрібно. Я вже домовився з Трі-Тахіоном“."
+		},
+		"TTCR_BountyHunterOptionsButDer2": {
+			"options": "ttcrBH_butFaith:„Як ви могли напасти на $playerBrotherOrSister Вірного?“"
+		},
+		"TTCR_BountyHunterOptionsButPhase": {
+			"options": "ttcrBH_but:„Навпаки, я вже домовився з Трі-Тахіоном“."
+		},
+		"TTCR_BountyHunterOptionsButWolf": {
+			"options": "ttcrBH_but:„Е-е. Я вже домовився з Трі-Тахіоном. Можете відступити“."
+		},
+		"TTCR_BountyHunterOptionsCut": {
+			"options": "cutCommLink:Перервати зв'язок"
+		},
 		"MCBShowBounty": {
 			"options": "mcb_showIntel:Продовжити"
 		},
