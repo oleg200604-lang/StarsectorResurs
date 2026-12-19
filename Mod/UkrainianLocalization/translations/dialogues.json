@@ -4624,6 +4624,183 @@
 		},
 		"gaATGluddicScanHubOptionsC": {
 			"text": "„Благословенний $playerName! Нехай світло Людда завжди освітлює ваш шлях. Завдяки вашій допомозі ми продовжуємо священну варту“. „Певен, Повернений Пророк скоро прийде“, — каже $heOrShe й осяйно всміхається."
+		},
+		"lppVolturnCurateAskArmed": {
+			"text": "„Це лише пістолет“, — каже вона. „Не такий уже й важкий“."
+		},
+		"lppVolturnCurateAskBlessing": {
+			"text": "Вона підводить брову. „Можу благословити вас, якщо саме цього хочете“. Вона вмочує два пальці в чашку чаю й бризкає на вас краплями. „Нехай прочанин переді мною знайде благодать на Шляху Людда. Нехай Провидіння буде милосердним у скруті; а якщо ні — нехай він смиренно схилить голову в молитві до Творця, що створив зорі довкола, благаючи пробачити гріхи й указати шлях“. „Ось“, — вона опускає руку на стіл. „Тепер ви благословенні“.",
+			"options": "lpp_volturnCurateResponses:Дякую, мабуть."
+		},
+		"lppVolturnCurateAskBlessingSD": {
+			"text": "„Гадаю, я могла б благословити вас“, — повільно каже вона. „Але святиню зачинено, хіба не чули? Це було б…“ Вона вдає, ніби добирає слова. „Нелояльно“. Жінка знизує плечима й розводить руками."
+		},
+		"lppVolturnCurateAskInsurgency": {
+			"text": "Вона довго дивиться на вас. „Давно, ще до… багатьох подій, того, хто мав стати Люддом, переслідувала влада Домену. Електронні очі були всюди, приховані вуха — теж. Та безліч дрібних демонів не знайшла того, хто мав стати Люддом: він сховався серед друзів і попутників“. „Знаєте, чому?“",
+			"options": "lpp_volturnCurateAskInsurgency2:Продовжити"
+		},
+		"lppVolturnCurateAskInsurgency2": {
+			"text": "„OPSEC“, — каже вона, штовхаючи ніжку стола; чайний сервіз дзенькає. „Зрештою Людда зрадили, звісно, але що вдієш? Усе добре колись закінчується“. Вона зітхає й продовжує бадьорим, покірним голосом: „Ні, офіцере, я ніколи не чула про повстанців. Звучить жахливо“."
+		},
+		"lppVolturnCurateAskInsurgencySD": {
+			"text": "Вона довго дивиться на вас. „Ні, офіцере. Я озброєна лише для захисту святині від мародерів і терористів. Самі знаєте, які часи. Влада Верховного виконавця… перевантажена“. У її погляді помітний осуд, але вона знає, коли краще промовчати."
+		},
+		"lppVolturnCurateAskPilgrim": {
+			"text": "„Тоді я проведу вас до святині“, — каже вона. „Саймоне?“ — звертається вона до когось позаду вас. — „Можете теж сховати зброю“. Ви обертаєтеся, і Саймон виконує її прохання, винувато напіввіддаючи честь. Служителька всміхається, розводить руки й показує шлях до внутрішньої святині.",
+			"options": "lpp_volturnShrineFirstVisit4:Продовжити"
+		},
+		"lppVolturnCurateAskPilgrimSD": {
+			"text": "„Прочанин? Ви?“ — вона дивиться на вас спантеличено.",
+			"options": "lpp_volturnShrineFirstVisit4:Продовжити"
+		},
+		"lppVolturnCurateAskSeeShrine": {
+			"text": "„Тоді я проведу вас до святині“, — каже вона. „Саймоне?“ — звертається вона до когось позаду вас. — „Можете теж сховати пістолет“. Ви обертаєтеся, і Саймон виконує її прохання, винувато напіввіддаючи честь. Служителька всміхається, розводить руки й показує шлях до внутрішньої святині.",
+			"options": "lpp_volturnShrineFirstVisit4:Продовжити"
+		},
+		"lppVolturnCurateAskSeeShrineSD": {
+			"text": "„Як я розумію“, — каже вона, — „погляди вашого Верховного виконавця загалом суперечать настановам Церкви Галактичного Спокути — і особливо вченню Людда“.",
+			"options": "lpp_volturnCurateSeeShrineSDjustDoIt:Просто покажіть мені святинюlpp_volturnCurateSeeShrineSDlearn:У нас є спільне: повага до традицій і родиниlpp_volturnCurateSeeShrineSDlecture:Я прийшов не слухати лекцію з богослов'я"
+		},
+		"lppVolturnCurateChurchThink": {
+			"text": "„Церква — не одна людина, а спільнота багатьох, об'єднаних собором“, — каже вона. „Дехто палко підтримує нашу справу, а дехто лише молиться“. Її обличчя темнішає. „А я молюся, щоб Церква, об'єднавшись, не відвернулася від наших страждань. Кажуть, Людд невідривно плакав; хотілося б, щоб Отці й Матері нашої Церкви чинили так само“."
+		},
+		"lppVolturnCurateConfirmed": {
+			"text": "„Я зробила з вас вірянина“, — всміхається служителька. „Чудово“."
+		},
+		"lppVolturnCurateDrinkTea": {
+			"text": "Чай насичений умамі. Менше трав'янистий, більше солонуватий. „Скромний місцевий сорт“, — каже жінка. „Тартеський коричневий нині важко дістати через окупацію“."
+		},
+		"lppVolturnCurateIsJustCandle": {
+			"text": "Цього разу вона не відповідає. Здається, вона сумно дивиться на свічки перед вами."
+		},
+		"lppVolturnCurateLightTheCandle": {
+			"text": "„Передаємо смолоскип далі“, — каже служителька. „Світло полум'я, світло віри“. Вона хитро дивиться на вас. „Або це просто свічка“."
+		},
+		"lppVolturnCurateLuddicPath": {
+			"text": "„Ні, зовсім ні“. Вона дивиться на вас із відразою. „Я служителька Церкви Галактичного Спокути. Те, що роблю я, і те, що роблять вони, — зовсім різні речі. Сподіваюся, щиро сподіваюся, ви це розумієте“. Вона переводить погляд на зброю. „Визнаю, контакти були… Щодня це випробування. Молюся, щоб ми не надто віддалилися від Людда“."
+		},
+		"lppVolturnCurateNotJustCandle": {
+			"text": "„Пневма живе в цих словах“. Здається, вона сумно дивиться на свічки перед вами."
+		},
+		"lppVolturnCurateResponses1a": {
+			"options": "lpp_volturnCurateAskArmed:Як на служительку святині, ви добре озброєні."
+		},
+		"lppVolturnCurateResponses1b": {
+			"options": "lpp_volturnCurateAskInsurgency:Тобто ви з повстанців Волтурна?"
+		},
+		"lppVolturnCurateResponses1b2": {
+			"options": "lpp_volturnCurateAskInsurgencySD:Ви належите до повстанців Волтурна?"
+		},
+		"lppVolturnCurateResponses1c": {
+			"options": "lpp_volturnCurateAskBlessing:Хіба вам не належить говорити про благословення?"
+		},
+		"lppVolturnCurateResponses1d": {
+			"options": "lpp_volturnCurateDrinkTea:Випити чаю"
+		},
+		"lppVolturnCurateResponses1e": {
+			"options": "lpp_volturnCurateAskSeeShrine:Я тут, щоб побачити святиню."
+		},
+		"lppVolturnCurateResponses1f": {
+			"options": "lpp_volturnCurateAskPilgrim:Я прибув сюди на прощу до святині."
+		},
+		"lppVolturnCurateResponses1g": {
+			"options": "lpp_volturnCurateSDReport:Можу повідомити про вас за погрозу офіцеру на службі Сіндрійського Диктату."
+		},
+		"lppVolturnCurateResponses2SDa": {
+			"options": "lpp_volturnCurateSDdisappointing:Це трохи розчаровує."
+		},
+		"lppVolturnCurateResponses2SDa2": {
+			"options": "lpp_volturnCurateSDhumble:Це… мило. Скромно."
+		},
+		"lppVolturnCurateResponses2SDb": {
+			"options": "lpp_volturnCurateSDcriticism:Відчуваю у ваших словах нотку критики."
+		},
+		"lppVolturnCurateResponses2SDc": {
+			"options": "lpp_volturnCurateSDstubborn:Чому ви такі вперті й відсталі? Я ж намагаюся допомогти."
+		},
+		"lppVolturnCurateResponses2SDd": {
+			"options": "lpp_volturnCurateSDaccepted:Якби ви визнали Верховного виконавця, до такого б не дійшло."
+		},
+		"lppVolturnCurateResponses2SDd2": {
+			"options": "lpp_volturnCurateSDchurch:Якщо Церква вас покинула, навіщо залишатися?"
+		},
+		"lppVolturnCurateResponses2SDe": {
+			"options": "lpp_volturnCurateSDcompromise:Тоді компроміс: моліться приватно, а публічно підтримуйте Виконавця."
+		},
+		"lppVolturnCurateResponses2SDg": {
+			"options": "lpp_volturnShrineFirstLeave1:Піти"
+		},
+		"lppVolturnCurateResponses2a": {
+			"options": "lpp_volturnCurateConfirmed:Схоже, це підтверджує вашу причетність до повстанців."
+		},
+		"lppVolturnCurateResponses2b": {
+			"options": "lpp_volturnCurateTroubling:У вас… тривожний арсенал."
+		},
+		"lppVolturnCurateResponses2c": {
+			"options": "lpp_volturnCurateAreYouPath:Ви належите до Шляху Людда?"
+		},
+		"lppVolturnCurateResponses2d": {
+			"options": "lpp_volturnCurateChurchThink:Що Церква думає про вашу участь у повстанні?"
+		},
+		"lppVolturnCurateResponses2e": {
+			"options": "lpp_volturnCurateCandle:Запалити свічку"
+		},
+		"lppVolturnCurateResponses2f": {
+			"options": "lpp_volturnCurateNotJustCandle:Це не просто свічка."
+		},
+		"lppVolturnCurateResponses2fb": {
+			"options": "lpp_volturnCurateIsJustCandle:Це просто свічка."
+		},
+		"lppVolturnCurateResponses2g": {
+			"options": "lpp_volturnCurateWindow:На мить визирнути у вікно"
+		},
+		"lppVolturnCurateResponses2i": {
+			"options": "lpp_volturnShrineFirstLeave1:Покинути святиню"
+		},
+		"lppVolturnCurateSDReport": {
+			"text": "„Можете“, — визнає вона, не відводячи погляду. „То робіть або ні. Я вже стара, щоб танцювати довкола натяків на погрози“. Вона вперше сьорбає чаю. „Я могла б зараз подрімати“."
+		},
+		"lppVolturnCurateSDaccepted": {
+			"text": "„Є одна пропозиція“, — удавано бадьоро каже вона. „Можемо поставити тут один із тих голографічних портретів Андради“, — вона махає рукою на центр святині, — „щоб зосередити молитви й зробити щось корисне“."
+		},
+		"lppVolturnCurateSDcompromise": {
+			"text": "„Оце“, — вона показує на напівзруйновану святиню довкола, — „і є компроміс. Такий, якого вимагає ваш Виконавець“. „Якщо поступитися ще, ми цілком зрадимо вчення Людда. Тож я залишаюся тут“."
+		},
+		"lppVolturnCurateSDcriticism": {
+			"text": "„О?“ — вона підводить на вас брову. „Гаразд. Брехати — гріх, а спокута має з чогось починатися“. Вона піднімає підборіддя й дивиться на вас. „Ваш Сіндрійський Диктат майже знищив святиню. Солдати й МуніСек переслідують прочан і заарештовують вірних, а потім крадуть наші пожертви“. „Та поки святиню не чіпають, Церква воліє підставити другу щоку“."
+		},
+		"lppVolturnCurateSDcriticism2": {
+			"text": "„Моя віра — не Церква“, — палко каже вона. „Нехай позбавлять мене сану й відлучать, якщо хочуть. Тут це нічого не змінить“."
+		},
+		"lppVolturnCurateSDhumble": {
+			"text": "Вона озирається, наче вперше помічає довколишнє. „А й справді“. „Та це доречно. Нагадує нам про наше місце в цьому світі“."
+		},
+		"lppVolturnCurateSDstubborn": {
+			"text": "„Я обміркую вашу пропозицію, коли зможу поставити те саме запитання моїм парафіянам, яких відправили до Круора“, — каже вона. „Поки ви не повернете їх“, — її очі блищать від сліз, — „я чинитиму по-своєму“."
+		},
+		"lppVolturnCurateSDstubborn2": {
+			"text": "„Ну… добре“, — затинаючись каже служителька, не дивлячись на вас. „А тепер ідіть“.",
+			"options": "lpp_volturnShrineFirstLeave1:Піти"
+		},
+		"lppVolturnCurateSeeShrineSDjustDoIt": {
+			"text": "Служителька удавано всміхається, тоді розводить руки й показує шлях до внутрішньої святині.",
+			"options": "lpp_volturnShrineFirstVisit4:Продовжити"
+		},
+		"lppVolturnCurateSeeShrineSDlearn": {
+			"text": "„Цікаво“, — бреше вона. „Розкажете більше, коли оглянете святиню“."
+		},
+		"lppVolturnCurateSeeShrineSDlecture": {
+			"text": "„Звісно, що ні“, — каже вона. „Не моя робота“."
+		},
+		"lppVolturnCurateTroubling": {
+			"text": "Служителька хмуриться. „Що вас непокоїть?“",
+			"options": "lpp_volturnCurateTroubleViolent:Насильство. Хіба це не релігія миру?lpp_volturnCurateTroubleShrine:Це святиня. Хіба вона не священна?lpp_volturnCurateTroubleHeavier:У вас немає важкої зброї. Як ви битиметеся з броньованими цілями?"
+		},
+		"lppVolturnCurateTroublingHeavier": {
+			"text": "Усмішка поглиблює зморшки на її обличчі. „Гадаю, ми розуміємо одне одного“."
+		},
+		"lppVolturnCurateTroublingShrine": {
+			"text": "Служителька суворо дивиться на вас: „У книзі є слова: 'Блаженні миротворці'. Та мир сам себе не встановить“. „Людд не був воєначальником, але знав, коли треба битися. Хіба не самопожертвою й мучеництвом Людд здобув перемогу?“ Вона недбало махає рукою. „Для вас це, може, просто слова. А для мене все простіше: я не дозволю, щоб ще когось із моєї пастви відправили до копалень Круора в жертву якомусь жалюгідному Люциферові“."
 		}
 	},
 	"rules/askoniaCrisis2.csv": {}
