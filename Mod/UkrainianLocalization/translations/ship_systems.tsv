@@ -1,0 +1,63 @@
+flarelauncher	name	Ракетниця
+canister_flak	name	Контейнерна зеніт-картеч
+flarelauncher_fighter	name	Пускова хибних ракет
+flarelauncher_single	name	Пускова хибних ракет (одинична)
+flarelauncher_active	name	Активна ракетниця
+burndrive	name	Форсаж двигуна
+combat_burn	name	Бойовий форсаж
+microburn	name	Плазмовий форсаж
+microburn_omega	name	Мікрофорсаж
+maneuveringjets	name	Маневрові двигуни
+dynamic_stabilizer	name	Динамічний стабілізатор
+inferniuminjector	name	Інжектор „Інферніум“
+fastmissileracks	name	Швидкі ракетні стійки
+fortressshield	name	Щит-фортеця
+highenergyfocus	name	Фокус високої енергії
+phaseteleporter	name	Фазовий телепорт
+displacer	name	Фазовий ковзач
+drone_pd	name	Дрони ближньої оборони
+drone_pd_x2	name	Дрони ближньої оборони
+drone_borer	name	Дрони-бурильники
+drone_sensor	name	Сенсорні дрони
+drone_terminator	name	Дрон-термінатор
+ammofeed	name	Прискорений боєподавач
+lidararray	name	Лідарна решітка
+emp	name	Випромінювач ЕМІ
+forgevats	name	Автоматичний ракетний ковальський цех
+damper	name	Демпферне поле
+damper_omega	name	Демпфер ентропії
+temporalshell	name	Часова оболонка
+acausaldisruptor	name	Квантовий руйнівник
+entropyamplifier	name	Підсилювач ентропії
+interdictor	name	Решітка-інтердиктор
+mine_strike	name	Мінний удар
+cryoflux	name	Кріофлюксовий перетворювач
+reservewing	name	Резервне розгортання
+targetingfeed	name	Канал наведення
+recalldevice	name	Пристрій повернення
+plasmajets	name	Плазмові сопла
+orion_device	name	Пристрій „Оріон“
+nova_burst	name	Нова-спалах
+energy_conversion	name	Енергоперетворення
+chiral_figment	name	Хіральна примара
+phasecloak	name	Фазовий плащ
+skimmer_drone	name	Фазовий ковзач (дрон)
+displacer_degraded	name	Пошкоджений фазовий ковзач
+traveldrive	name	Повний форсаж
+forgevats_station	name	Важкий автоматичний ракетний цех
+drone_station_lt	name	Дрони „Мерлон“
+drone_station_mid	name	Дрони „Равелін“
+drone_station_high	name	Дрони „Ґарґул“
+mine_strike_station	name	Мінний удар
+mote_control	name	Привабник часток
+drone_strike	name	Послідовність знищення
+energy_lash	name	Енергетичний батіг
+displacer_threat	name	Витискач
+incursion_mode	name	Режим вторгнення
+extraction_protocol	name	Протокол вилучення
+fragment_volley	name	Залп фрагментів
+construction_swarm	name	Будівельний рій
+convulsive_lunge	name	Судомний випад
+darkened_gaze	name	Затемнений погляд
+shrouded_vortex	name	Огорнутий вир
+tenebrous_expulsion	name	Похмуре вигнання

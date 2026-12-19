@@ -1,0 +1,149 @@
+{
+	"planets": {
+		"Nebula (Old)": "Туманність (стара)",
+		"Nebula": "Туманність",
+		"Nebula (Young)": "Туманність (молода)",
+		"Neutron Star": "Нейтронна зоря",
+		"Black Hole": "Чорна діра",
+		"Yellow Star": "Жовта зоря",
+		"White Dwarf": "Білий карлик",
+		"Blue Giant": "Блакитний гігант",
+		"Blue Supergiant": "Блакитний надгігант",
+		"Orange Star": "Помаранчева зоря",
+		"Orange Giant": "Помаранчевий гігант",
+		"Red Supergiant": "Червоний надгігант",
+		"Red Giant": "Червоний гігант",
+		"Red Dwarf": "Червоний карлик",
+		"Brown Dwarf": "Бурий карлик",
+		"Gas Giant": "Газовий гігант",
+		"Ice Giant": "Крижаний гігант",
+		"Volcanic": "Вулканічна",
+		"Frozen": "Крижана",
+		"Barren": "Безплідна",
+		"Toxic": "Токсична",
+		"Jungle": "Джунглі",
+		"Terran": "Земного типу",
+		"Desert": "Пустельна",
+		"Arid": "Посушлива",
+		"Cryovolcanic": "Кріовулканічна",
+		"Rocky Metallic": "Скелясто-металева",
+		"Rocky Unstable": "Скелясто-нестабільна",
+		"Water": "Водна",
+		"Rocky Ice": "Скелясто-крижана",
+		"Irradiated": "Радіоактивна",
+		"Barren-Bombarded": "Безплідна (бомбардована)",
+		"Tundra": "Тундра",
+		"Barren-Desert": "Безплідно-пустельна",
+		"Terran Eccentric": "Земного типу (ексцентрична)"
+	},
+	"factions": {
+		"derelict": {
+			"displayName": "Покинуті",
+			"displayNameWithArticle": "Покинуті",
+			"displayNameLong": "Покинуті дослідницькі кораблі Домену",
+			"displayNameLongWithArticle": "Покинуті дослідницькі кораблі Домену"
+		},
+		"diktat_achilles": {
+			"displayName": "Сіндрійські реформатори",
+			"displayNameWithArticle": "Реформований Сіндрійський Діктат"
+		},
+		"dweller": {
+			"displayName": "Оповитий Мешканець",
+			"displayNameWithArticle": "Оповитий Мешканець",
+			"displayNameLong": "Оповитий Мешканець",
+			"displayNameLongWithArticle": "Оповитий Мешканець"
+		},
+		"hegemony": {
+			"displayName": "Гегемонія",
+			"displayNameWithArticle": "Гегемонія"
+		},
+		"independent": {
+			"displayName": "незалежні",
+			"displayNameWithArticle": "незалежні",
+			"displayNameLong": "незалежні",
+			"displayNameLongWithArticle": "незалежні"
+		},
+		"knights_of_ludd": {
+			"displayName": "Лицарі Лудда",
+			"displayNameWithArticle": "Лицарі Лудда"
+		},
+		"lions_guard": {
+			"displayName": "Лайонс Гард",
+			"displayNameWithArticle": "Лайонс Гард"
+		},
+		"luddic_church": {
+			"displayName": "Церква Галактичного Спокутування",
+			"displayNameWithArticle": "Церква Галактичного Спокутування",
+			"displayNameLong": "Церква Галактичного Спокутування",
+			"displayNameLongWithArticle": "Церква Галактичного Спокутування"
+		},
+		"luddic_path": {
+			"displayName": "Шлях Луддитів",
+			"displayNameWithArticle": "Шлях Луддитів"
+		},
+		"mercenary": {
+			"displayName": "найманці",
+			"displayNameWithArticle": "найманці",
+			"displayNameLong": "найманці",
+			"displayNameLongWithArticle": "найманці"
+		},
+		"neutral": {
+			"displayName": "Нейтральні",
+			"displayNameWithArticle": "Нейтральні"
+		},
+		"omega": {
+			"displayName": "Омега",
+			"displayNameWithArticle": "Омега",
+			"displayNameLong": "Омега",
+			"displayNameLongWithArticle": "Омега"
+		},
+		"persean_league": {
+			"displayName": "Персейська Ліга",
+			"displayNameWithArticle": "Персейська Ліга",
+			"displayNameLong": "Персейська Ліга",
+			"displayNameLongWithArticle": "Персейська Ліга"
+		},
+		"pirates": {
+			"displayName": "пірати",
+			"displayNameWithArticle": "пірати"
+		},
+		"poor": {
+			"displayName": "біженці",
+			"displayNameWithArticle": "біженці",
+			"displayNameLong": "біженці",
+			"displayNameLongWithArticle": "біженці"
+		},
+		"remnants": {
+			"displayName": "Залишки",
+			"displayNameWithArticle": "Залишки",
+			"displayNameLong": "Залишки ШІ",
+			"displayNameLongWithArticle": "Залишки ШІ"
+		},
+		"scavengers": {
+			"displayName": "старателі",
+			"displayNameWithArticle": "старателі"
+		},
+		"sindrian_diktat": {
+			"displayName": "Сіндрійський Діктат",
+			"displayNameWithArticle": "Сіндрійський Діктат"
+		},
+		"sleeper": {
+			"displayName": "сплячі",
+			"displayNameWithArticle": "сплячі",
+			"displayNameLong": "сплячі",
+			"displayNameLongWithArticle": "сплячі"
+		},
+		"threat": {
+			"displayName": "Загроза",
+			"displayNameWithArticle": "Загроза",
+			"displayNameLong": "Загроза",
+			"displayNameLongWithArticle": "Загроза"
+		},
+		"tritachyon": {
+			"displayName": "Три-Тачіон",
+			"displayNameWithArticle": "Три-Тачіон",
+			"displayNameLong": "Корпорація Три-Тачіон",
+			"displayNameLongWithArticle": "Корпорація Три-Тачіон"
+		}
+	}
+}

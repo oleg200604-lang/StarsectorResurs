@@ -1,0 +1,357 @@
+{
+	"ranks": {
+		"factionLeader": {
+			"name": "Верховний командувач"
+		},
+		"houseLeader": {
+			"name": "Глава дому"
+		},
+		"houseLeaderMale": {
+			"name": "Патріарх дому"
+		},
+		"houseLeaderFemale": {
+			"name": "Матріарх дому"
+		},
+		"spaceSailor": {
+			"name": "Космонавт"
+		},
+		"spaceChief": {
+			"name": "Старшина"
+		},
+		"spaceEnsign": {
+			"name": "Мічман"
+		},
+		"spaceLieutenant": {
+			"name": "Лейтенант"
+		},
+		"spaceCommander": {
+			"name": "Командор"
+		},
+		"spaceCaptain": {
+			"name": "Капітан"
+		},
+		"spaceAdmiral": {
+			"name": "Адмірал"
+		},
+		"spaceMarshal": {
+			"name": "Космічний маршал"
+		},
+		"groundPrivate": {
+			"name": "Рядовий"
+		},
+		"groundSergeant": {
+			"name": "Сержант"
+		},
+		"groundLieutenant": {
+			"name": "Лейтенант"
+		},
+		"groundCaptain": {
+			"name": "Капітан"
+		},
+		"groundMajor": {
+			"name": "Майор"
+		},
+		"groundColonel": {
+			"name": "Полковник"
+		},
+		"groundGeneral": {
+			"name": "Генерал"
+		},
+		"knightCaptain": {
+			"name": "Лицар-капітан"
+		},
+		"chiefHighInspector": {
+			"name": "Головний верховний інспектор"
+		},
+		"deputyStarMarshal": {
+			"name": "Заступник зоряного маршала"
+		},
+		"guardHighDeputyExecutor": {
+			"name": "Верховний заступник виконавця гвардії"
+		},
+		"citizen": {
+			"name": "Громадянин"
+		},
+		"executive": {
+			"name": "Керівник"
+		},
+		"seniorExecutive": {
+			"name": "Старший керівник"
+		},
+		"agent": {
+			"name": "Агент"
+		},
+		"specialAgent": {
+			"name": "Спеціальний агент"
+		},
+		"artificialIntelligence": {
+			"name": "Штучний інтелект"
+		},
+		"pilot": {
+			"name": "Пілот"
+		},
+		"unknown": {
+			"name": "Невідомо"
+		},
+		"criminal": {
+			"name": "Злочинець"
+		},
+		"fugitive": {
+			"name": "Втікач"
+		},
+		"brother": {
+			"name": "Брат"
+		},
+		"sister": {
+			"name": "Сестра"
+		},
+		"father": {
+			"name": "Отець"
+		},
+		"mother": {
+			"name": "Матір"
+		},
+		"elder": {
+			"name": "Старійшина"
+		},
+		"aristocrat": {
+			"name": "Аристократ"
+		},
+		"terrorist": {
+			"name": "Терорист"
+		},
+		"freedomFighter": {
+			"name": "Борець за свободу"
+		},
+		"clone": {
+			"name": "Клон"
+		}
+	},
+	"posts": {
+		"factionLeader": {
+			"name": "Верховний командувач"
+		},
+		"patrolCommander": {
+			"name": "Командир патруля"
+		},
+		"fleetCommander": {
+			"name": "Командувач флоту"
+		},
+		"baseCommander": {
+			"name": "Командир бази"
+		},
+		"stationCommander": {
+			"name": "Командир станції"
+		},
+		"outpostCommander": {
+			"name": "Командир форпосту"
+		},
+		"portmaster": {
+			"name": "Начальник порту"
+		},
+		"personnelOfficer": {
+			"name": "Кадровик"
+		},
+		"intelligenceDirector": {
+			"name": "Директор розвідки"
+		},
+		"guardLeader": {
+			"name": "Директор спецпідрозділів"
+		},
+		"supplyOfficer": {
+			"name": "Квартирмейстер"
+		},
+		"supplyManager": {
+			"name": "Керівник постачання"
+		},
+		"medicalSupplier": {
+			"name": "Постачальник медикаментів"
+		},
+		"administrator": {
+			"name": "Адміністратор"
+		},
+		"militaryAdministrator": {
+			"name": "Військовий губернатор"
+		},
+		"freeAdmin": {
+			"name": "Адміністратор-фрілансер"
+		},
+		"guildMaster": {
+			"name": "Голова гільдії"
+		},
+		"communeLeader": {
+			"name": "Лідер комуни"
+		},
+		"executive": {
+			"name": "Керівник"
+		},
+		"seniorExecutive": {
+			"name": "Старший керівник"
+		},
+		"minorCriminal": {
+			"name": "Дрібний злочинець"
+		},
+		"criminal": {
+			"name": "Злочинець"
+		},
+		"spacer": {
+			"name": "Космонавт"
+		},
+		"genericMilitary": {
+			"name": "Командир"
+		},
+		"marineSquadLeader": {
+			"name": "Сержант"
+		},
+		"trader": {
+			"name": "Торговець"
+		},
+		"merchant": {
+			"name": "Купець"
+		},
+		"investor": {
+			"name": "Інвестор"
+		},
+		"commodities_agent": {
+			"name": "Агент із товарів"
+		},
+		"entrepreneur": {
+			"name": "Підприємець"
+		},
+		"nanoforge_engineer": {
+			"name": "Інженер нанофоржу"
+		},
+		"shady": {
+			"name": "Підозрілий тип"
+		},
+		"gangster": {
+			"name": "Гангстер"
+		},
+		"smuggler": {
+			"name": "Контрабандист"
+		},
+		"fence": {
+			"name": "Скупник краденого"
+		},
+		"armsDealer": {
+			"name": "Торговець зброєю"
+		},
+		"underworldBoss": {
+			"name": "Бос підпілля"
+		},
+		"citizen": {
+			"name": "Громадянин"
+		},
+		"boss": {
+			"name": "Бос"
+		},
+		"crewBoss": {
+			"name": "Бригадир"
+		},
+		"mercenary": {
+			"name": "Офіцер-найманець"
+		},
+		"officer": {
+			"name": "Офіцер"
+		},
+		"officer_for_hire": {
+			"name": "Офіцер (доступний для найму)"
+		},
+		"investigator": {
+			"name": "Головний слідчий"
+		},
+		"agent": {
+			"name": "Агент"
+		},
+		"specialAgent": {
+			"name": "Спеціальний агент"
+		},
+		"provost": {
+			"name": "Проректор"
+		},
+		"academician": {
+			"name": "Академік"
+		},
+		"associate_academician": {
+			"name": "Член-кореспондент"
+		},
+		"assistant_academician": {
+			"name": "Асистент академіка"
+		},
+		"securityChief": {
+			"name": "Начальник охорони"
+		},
+		"doctor": {
+			"name": "Лікар"
+		},
+		"hacker": {
+			"name": "Хакер"
+		},
+		"hermit": {
+			"name": "Відлюдник"
+		},
+		"pensioner": {
+			"name": "Пенсіонер"
+		},
+		"activist": {
+			"name": "Активіст"
+		},
+		"scientist": {
+			"name": "Науковець"
+		},
+		"terrorist": {
+			"name": "Терорист"
+		},
+		"warlord": {
+			"name": "Воєначальник"
+		},
+		"unknown": {
+			"name": "Невідомо"
+		},
+		"aristocrat": {
+			"name": "Аристократ"
+		},
+		"curate": {
+			"name": "Курат"
+		},
+		"synodSubcurate": {
+			"name": "Субкурат Синоду"
+		},
+		"subcurate": {
+			"name": "Субкурат"
+		},
+		"archcurate": {
+			"name": "Архікурат"
+		},
+		"heretic": {
+			"name": "Єретик"
+		},
+		"shrinePriest": {
+			"name": "Курат Сакрарію"
+		},
+		"excubitorOrbis": {
+			"name": "Екскубітор Орбіса"
+		},
+		"initiate": {
+			"name": "Посвячений"
+		},
+		"novice": {
+			"name": "Послушник"
+		},
+		"pilgrim": {
+			"name": "Прочанин"
+		},
+		"exile": {
+			"name": "Вигнанець"
+		},
+		"gammaCore": {
+			"name": "Гамма-ядро"
+		},
+		"betaCore": {
+			"name": "Бета-ядро"
+		},
+		"alphaCore": {
+			"name": "Альфа-ядро"
+		}
+	}
+}

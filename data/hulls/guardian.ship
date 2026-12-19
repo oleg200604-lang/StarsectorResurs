@@ -1,0 +1,429 @@
+{
+    "bounds": [
+        10,
+        71,
+        117,
+        19,
+        124,
+        -1,
+        116,
+        -20,
+        10,
+        -73,
+        92,
+        -50,
+        128,
+        -101,
+        74,
+        -165,
+        -3,
+        -163,
+        -33,
+        -138,
+        -36,
+        -164,
+        -83,
+        -152,
+        -125,
+        -102,
+        -93,
+        -88,
+        -48,
+        -117,
+        -33,
+        -83,
+        -58,
+        -62,
+        -90,
+        -75,
+        -126,
+        -70,
+        -144,
+        -1,
+        -126,
+        69,
+        -89,
+        73,
+        -58,
+        62,
+        -33,
+        81,
+        -47,
+        119,
+        -93,
+        86,
+        -126,
+        100,
+        -83,
+        150,
+        -34,
+        162,
+        -33,
+        134,
+        -2,
+        164,
+        74,
+        163,
+        128,
+        99,
+        92,
+        48
+    ],
+    "builtInMods": [
+        "automated",
+        "advancedcore",
+        "missile_reload"
+    ],
+    "center": [
+        173,
+        158
+    ],
+    "collisionRadius": 230,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 32,
+            "length": 24,
+            "location": [
+                -131,
+                64
+            ],
+            "style": "LOW_TECH",
+            "width": 8
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 32,
+            "location": [
+                -135,
+                49
+            ],
+            "style": "LOW_TECH",
+            "width": 16
+        },
+        {
+            "angle": 180,
+            "contrailSize": 54,
+            "length": 48,
+            "location": [
+                -138,
+                27
+            ],
+            "style": "LOW_TECH",
+            "width": 20
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 60,
+            "location": [
+                -148,
+                -1
+            ],
+            "style": "LOW_TECH",
+            "width": 28
+        },
+        {
+            "angle": 180,
+            "contrailSize": 54,
+            "length": 48,
+            "location": [
+                -138,
+                -29
+            ],
+            "style": "LOW_TECH",
+            "width": 20
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 32,
+            "location": [
+                -135,
+                -51
+            ],
+            "style": "LOW_TECH",
+            "width": 12
+        },
+        {
+            "angle": 180,
+            "contrailSize": 32,
+            "length": 24,
+            "location": [
+                -131,
+                -66
+            ],
+            "style": "LOW_TECH",
+            "width": 8
+        }
+    ],
+    "height": 300,
+    "hullId": "guardian",
+    "hullName": "Guardian",
+    "hullSize": "CAPITAL_SHIP",
+    "shieldCenter": [
+        1,
+        0
+    ],
+    "shieldRadius": 230,
+    "spriteName": "graphics/ships/derelict/derelict_guardian.png",
+    "style": "LOW_TECH",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 110,
+            "arc": 180,
+            "id": "WS 000",
+            "locations": [
+                -48,
+                132
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 250,
+            "arc": 180,
+            "id": "WS 001",
+            "locations": [
+                -48,
+                -134
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 100,
+            "arc": 160,
+            "id": "WS 002",
+            "locations": [
+                8,
+                142
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 260,
+            "arc": 160,
+            "id": "WS 003",
+            "locations": [
+                8,
+                -144
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 20,
+            "arc": 160,
+            "id": "WS 004",
+            "locations": [
+                58,
+                120
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": -20,
+            "arc": 160,
+            "id": "WS 005",
+            "locations": [
+                58,
+                -122
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 006",
+            "locations": [
+                91,
+                143
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "COMPOSITE"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 007",
+            "locations": [
+                118,
+                99
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 008",
+            "locations": [
+                119,
+                -101
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 009",
+            "locations": [
+                91,
+                -145
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "COMPOSITE"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 010",
+            "locations": [
+                111,
+                70
+            ],
+            "mount": "HARDPOINT",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 011",
+            "locations": [
+                111,
+                -72
+            ],
+            "mount": "HARDPOINT",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 012",
+            "locations": [
+                98,
+                53
+            ],
+            "mount": "HARDPOINT",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 0,
+            "arc": 16,
+            "id": "WS 013",
+            "locations": [
+                98,
+                -55
+            ],
+            "mount": "HARDPOINT",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 140,
+            "arc": 160,
+            "id": "WS 014",
+            "locations": [
+                -82,
+                126
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 220,
+            "arc": 160,
+            "id": "WS 015",
+            "locations": [
+                -82,
+                -128
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": -90,
+            "arc": 160,
+            "id": "WS 016",
+            "locations": [
+                42,
+                -163
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 90,
+            "arc": 160,
+            "id": "WS 017",
+            "locations": [
+                42,
+                161
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": -10,
+            "arc": 120,
+            "id": "WS 018",
+            "locations": [
+                72,
+                -86
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 10,
+            "arc": 120,
+            "id": "WS 019",
+            "locations": [
+                72,
+                84
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 180,
+            "arc": 130,
+            "id": "WS 020",
+            "locations": [
+                -86,
+                -1
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "HYBRID"
+        }
+    ],
+    "width": 348
+}

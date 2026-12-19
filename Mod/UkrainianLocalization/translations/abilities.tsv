@@ -1,0 +1,26 @@
+transponder	name	Транспондер
+transponder	desc	Передає вашу ідентифікацію; обов’язковий для легальної торгівлі.
+go_dark	name	Режим невидимості
+go_dark	desc	Зменшує сенсорний профіль ціною рівня швидкості.
+sensor_burst	name	Активний імпульс сенсорів
+sensor_burst	desc	Зупинка й збільшення дальності виявлення; флот легше виявити.
+emergency_burn	name	Екстрене прискорення
+emergency_burn	desc	Ненадовго підвищує рівень швидкості ціною пального та бойової готовності.
+sustained_burn	name	Тривале прискорення
+sustained_burn	desc	Підвищує рівень швидкості ціною розгону та часу виходу на режим.
+interdiction_pulse	name	Імпульс блокування
+interdiction_pulse	desc	Сповільнює інший флот, що рухається до джерела імпульсу.
+scavenge	name	Збір уламків
+scavenge	desc	Перебирає поле уламків у пошуках цінного.
+gravitic_scan	name	Нейтринний детектор
+gravitic_scan	desc	Виявляє об’єкти в системі на дуже великій відстані; ненадійний, дає хибні показання.
+fracture_jump	name	Поперечний стрибок
+fracture_jump	desc	Стрибок у систему крізь зародкову гравітаційну яму або одразу в гіперпростір.
+remote_survey	name	Віддалена розвідка
+remote_survey	desc	Визначає найперспективнішу ціль для дослідження в системі.
+distress_call	name	Сигнал лиха
+distress_call	desc	Подає сигнал лиха.
+reverse_polarity	name	Зворотна полярність
+reverse_polarity	desc	Налаштовує поле двигуна для руху в протилежному напрямку в потоках.
+generate_slipsurge	name	Створити сплеск потоку
+generate_slipsurge	desc	Створює потужний короткочасний потік, корисний для швидкого пересування.

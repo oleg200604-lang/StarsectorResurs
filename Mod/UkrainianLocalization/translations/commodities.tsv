@@ -1,0 +1,34 @@
+supplies	name	Припаси
+fuel	name	Пальне
+crew	name	Екіпаж
+marines	name	Морпіхи
+parts	name	Деталі доменного класу
+food	name	Їжа
+organics	name	Органіка
+volatiles	name	Леткі речовини
+ore	name	Руда
+rare_ore	name	Трансплутонієва руда
+metals	name	Метали
+rare_metals	name	Трансплутоніди
+heavy_machinery	name	Важке обладнання
+domestic_goods	name	Побутові товари
+organs	name	Вилучені органи
+drugs	name	Рекреаційні наркотики
+hand_weapons	name	Важке озброєння
+luxury_goods	name	Предмети розкоші
+lobster	name	Вольтурнійський омар
+ships	name	Корпуси та зброя кораблів
+ai_cores	name	ШІ-ядра
+alpha_core	name	Альфа-ядро
+beta_core	name	Бета-ядро
+gamma_core	name	Гамма-ядро
+omega_core	name	Омега-ядро
+survey_data	name	Дані розвідки
+survey_data_1	name	Дані розвідки I класу
+survey_data_2	name	Дані розвідки II класу
+survey_data_3	name	Дані розвідки III класу
+survey_data_4	name	Дані розвідки IV класу
+survey_data_5	name	Дані розвідки V класу
+blueprints	name	Креслення
+ship_weapons	name	Корабельне обладнання
+credits	name	Кредити

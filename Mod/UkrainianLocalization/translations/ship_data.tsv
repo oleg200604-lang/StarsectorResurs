@@ -1,0 +1,307 @@
+drone_pd	name	ПО-дрон
+drone_pd_midline	name	ПО-дрон
+drone_borer	name	Бурильник
+drone_assault	name	Штурмовий дрон
+drone_sensor	name	Сенсорний дрон
+drone_terminator	name	Термінатор
+merlon	name	Мерлон
+merlon	designation	Дрон
+gargoyle	name	Ґарґул
+gargoyle	designation	Дрон
+ravelin	name	Равелін
+ravelin	designation	Дрон
+dem_drone	name	ДЕМ-дрон
+talon	name	Талон
+dagger	name	Даґер
+wasp	name	Васп
+xyphos	name	Ксифос
+broadsword	name	Бродсворд
+piranha	name	Піранья
+trident	name	Трайдент
+longbow	name	Лонґбоу
+mining_drone	name	Видобувний под
+gladius	name	Гладіус
+warthog	name	Вортхог
+thunder	name	Тандер
+claw	name	Клов
+hoplon	name	Хопеш
+spark	name	Спарк
+lux	name	Люкс
+flash	name	Флеш
+perdition	name	Пердішн
+cobra	name	Кобра
+sarissa	name	Сарісса
+aspect	designation	Аспект
+attack_swarm	designation	Рій
+shrouded_vortex	designation	Огорнутий вир
+shrouded_ejecta	designation	Огорнутий викид
+wolf	name	Вулф
+wolf	designation	Фрегат
+hound	name	Гаунд
+hound	designation	Бойовий вантажовоз
+vanguard	name	Венґард
+vanguard	designation	Важкий фрегат
+hyperion	name	Гіперіон
+hyperion	designation	Просунута канонерка
+mercury	name	Меркурій
+mercury	designation	Шатл
+hermes	name	Гермес
+hermes	designation	Шатл
+lasher	name	Лешер
+lasher	designation	Фрегат
+omen	name	Омен
+omen	designation	Фрегат
+tempest	name	Темпест
+tempest	designation	Фрегат
+brawler	name	Броулер
+brawler	designation	Канонерка
+vigilance	name	Віджилнс
+vigilance	designation	Фрегат
+dram	name	Драм
+dram	designation	Танкер
+afflictor	name	Афліктор
+afflictor	designation	Фазовий фрегат
+shade	name	Шейд
+shade	designation	Фазовий фрегат
+ox	name	Окс
+ox	designation	Буксир
+cerberus	name	Цербер
+cerberus	designation	Бойовий вантажовоз
+monitor	name	Монітор
+monitor	designation	Фрегат
+shepherd	name	Шепард
+shepherd	designation	Тендер дронів
+kite	name	Кайт
+kite	designation	Шатл
+mudskipper	name	Мадскіпер
+mudskipper	designation	Цивільний транспорт
+centurion	name	Центуріон
+centurion	designation	Важкий фрегат
+scarab	name	Скарабей
+scarab	designation	Важкий фрегат
+wayfarer	name	Вейфарер
+wayfarer	designation	Бойовий вантажовоз
+warden	name	Вордн
+warden	designation	Дрон
+defender	name	Дефендер
+defender	designation	Дрон
+picket	name	Пікет
+picket	designation	Дрон
+sentry	name	Сентрі
+sentry	designation	Дрон
+lumen	name	Люмен
+lumen	designation	Дронокорабель
+glimmer	name	Глімер
+glimmer	designation	Дронокорабель
+gremlin	name	Греммлін
+gremlin	designation	Фазовий фрегат
+shard_left	designation	Лівий осколок
+shard_right	designation	Правий осколок
+skirmish_unit	designation	Загін супроводу
+hammerhead	name	Хаммерхед
+hammerhead	designation	Есмінець
+sunder	name	Сандер
+sunder	designation	Есмінець
+condor	name	Кондор
+condor	designation	Легкий авіаносець
+enforcer	name	Енфорсер
+enforcer	designation	Есмінець
+manticore	name	Мантикора
+manticore	designation	Есмінець
+buffalo	name	Баффало
+buffalo	designation	Вантажовоз
+gemini	name	Джеміні
+gemini	designation	Бойовий вантажовоз
+tarsus	name	Тарсус
+tarsus	designation	Вантажовоз
+valkyrie	name	Валькірія
+valkyrie	designation	Військовий транспорт
+phantom	name	Фантом
+phantom	designation	Фазовий транспорт
+buffalo2	name	Баффало Mk.II
+buffalo2	designation	Есмінець
+medusa	name	Медуза
+medusa	designation	Есмінець
+mule	name	Мул
+mule	designation	Бойовий вантажовоз
+phaeton	name	Фаетон
+phaeton	designation	Танкер
+crig	designation	Утилізаційна установка
+nebula	name	Небюла
+nebula	designation	Цивільний транспорт
+harbinger	name	Харбінджер
+harbinger	designation	Фазовий есмінець
+bastillon	name	Бастильйон
+bastillon	designation	Дрон
+berserker	name	Берсерк
+berserker	designation	Дрон
+fulgent	name	Фулджент
+fulgent	designation	Дронокорабель
+scintilla	name	Сцинтила
+scintilla	designation	Дронокорабель-носій
+drover	name	Дровер
+drover	designation	Легкий авіаносець
+shrike	name	Шрайк
+shrike	designation	Легкий есмінець
+facet	designation	Грань
+overseer_unit	designation	Наглядач
+assault_unit	designation	Штурмова одиниця
+shrouded_tendril	designation	Огорнутий відросток
+falcon	name	Фалкон
+falcon	designation	Легкий крейсер
+eagle	name	Іґл
+eagle	designation	Крейсер
+champion	name	Чемпіон
+champion	designation	Важкий крейсер
+venture	name	Венчур
+venture	designation	Крейсер
+apogee	name	Апогей
+apogee	designation	Крейсер
+dominator	name	Домінатор
+dominator	designation	Важкий крейсер
+eradicator	name	Ерадикатор
+eradicator	designation	Швидкий крейсер
+aurora	name	Аврора
+aurora	designation	Крейсер
+doom	name	Дум
+doom	designation	Фазовий крейсер
+grendel	name	Ґрендель
+grendel	designation	Фазовий крейсер
+heron	name	Герон
+heron	designation	Швидкий авіаносець
+gryphon	name	Ґрифон
+gryphon	designation	Ракетний крейсер
+starliner	name	Стерлайнер
+starliner	designation	Цивільний транспорт
+mora	name	Мора
+mora	designation	Авіаносець
+colossus	name	Колос
+colossus	designation	Важкий вантажовоз
+colossus2	name	Колос Mk.II
+colossus2	designation	Модифікований вантажовоз
+colossus3	name	Колос Mk.III
+colossus3	designation	Модифікований вантажовоз
+revenant	name	Ревенант
+revenant	designation	Фазовий тендер
+rampart	name	Рампарт
+rampart	designation	Дрон
+brilliant	name	Бріліант
+brilliant	designation	Крейсер-дронокорабель
+apex	name	Апекс
+apex	designation	Важкий дронокорабель
+fury	name	Ф’юрі
+fury	designation	Легкий крейсер
+anubis	name	Анубіс
+anubis	designation	Експериментальний крейсер
+tesseract	designation	Тесеракт
+hive_unit	designation	Одиниця „Вулик“
+standoff_unit	designation	Лінійна одиниця
+shrouded_eye	designation	Огорнуте око
+shrouded_maelstrom	designation	Огорнута круговерть
+onslaught	name	Онслот
+onslaught	designation	Лінкор
+onslaught_mk1	name	Онслот Mk.I
+onslaught_mk1	designation	Лінкор
+astral	name	Астрал
+astral	designation	Авіаносець
+atlas	name	Атлас
+atlas	designation	Супервантажовоз
+atlas2	name	Атлас Mk.II
+atlas2	designation	Модифікований супервантажовоз
+conquest	name	Конквест
+conquest	designation	Лінійний крейсер
+paragon	name	Парагон
+paragon	designation	Лінкор
+odyssey	name	Одіссей
+odyssey	designation	Лінійний крейсер
+prometheus	name	Прометей
+prometheus	designation	Танкер
+prometheus2	name	Прометей Mk.II
+prometheus2	designation	Модифікований танкер
+legion	name	Леґіон
+legion	designation	Лінійний авіаносець
+guardian	name	Ґардіан
+guardian	designation	Лінкор-дрон
+radiant	name	Рейдіант
+radiant	designation	Лінкор-дрон
+ziggurat	name	Зіґурат
+ziggurat	designation	Фазовий корабель
+invictus	name	Інвіктус
+invictus	designation	Дредноут
+pegasus	name	Пегас
+pegasus	designation	Лінкор
+retribution	name	Ретрибюшн
+retribution	designation	Лінійний крейсер
+nova	name	Нова
+nova	designation	Лінійний крейсер-дрон
+fabricator_unit	designation	Фабрикатор
+shrouded_maw	designation	Огорнута паща
+shuttlepod	name	Шатл-под
+shuttlepod	designation	Под
+station_small	name	Тестовий модульний корабель
+station_small	designation	Мала орбітальна станція
+station_derelict_survey_mothership	designation	Розвідувальний носій епохи Домену
+station1	name	Орбітальна станція
+station1	designation	Орбітальна станція
+station1_midline	name	Орбітальна станція
+station1_midline	designation	Орбітальна станція
+station1_hightech	name	Орбітальна станція
+station1_hightech	designation	Орбітальна станція
+station2	name	Бойова станція
+station2	designation	Бойова станція
+station2_midline	name	Бойова станція
+station2_midline	designation	Бойова станція
+station2_hightech	name	Бойова станція
+station2_hightech	designation	Бойова станція
+station3	name	Зоряна фортеця
+station3	designation	Зоряна фортеця
+station3_midline	name	Зоряна фортеця
+station3_midline	designation	Зоряна фортеця
+station3_hightech	name	Зоряна фортеця
+station3_hightech	designation	Зоряна фортеця
+module_bastion_pd1	designation	Бастіон ПО 1
+module_armour1	designation	Броня станції
+module_armour2	designation	Броня станції
+module_blocker1	designation	Структурний виступ станції
+module_blocker2	designation	Структурний виступ станції
+module_blocker2b	designation	Структурний виступ станції
+module_blocker2c	designation	Структурний виступ станції
+module_armour3	designation	Структурний виступ станції
+module_armour4	designation	Структурний виступ станції
+module_armour5	designation	Структурний виступ станції
+module_decor_midline1	designation	Розширення станції
+module_decor_midline2	designation	Розширення станції
+platform1	designation	Платформа озброєння
+module_large1_lowtech	designation	Важкий бойовий модуль
+module_large2_lowtech	designation	Важкий модуль підтримки
+module_bastion1_lowtech	designation	Бастіон ПО
+module_citadel1_lowtech	designation	Важка цитадель
+module_midline_broadside	designation	Важкий бортовий модуль
+module_midline_citadel	designation	Важка батарея станції
+module_midline_support	designation	Важкий модуль підтримки
+module_midline_bastion	designation	Легкий модуль підтримки
+module_hightech_shield	designation	Модуль щита
+module_hightech_citadel	designation	Важка цитадель
+module_hightech_hangar	designation	Модуль ангара
+module_hightech_armour	designation	Броня станції
+module_hightech_strut	designation	Розширення станції
+module_hightech_attack	designation	Батарея станції
+derelict_mothership_pod_s_right	designation	Гарматний под, малий
+derelict_mothership_pod_m_right	designation	Гарматний под, середній
+derelict_mothership_pod_m_left	designation	Гарматний под, середній
+derelict_mothership_pod_engine_left	designation	Гарматний под, кормовий
+derelict_mothership_bow_module	designation	Носовий модуль щита
+derelict_mothership_sensor_mast	designation	Носова сенсорна щогла
+remnant_station1	designation	Станція Залишків
+remnant_station2	designation	Вузол Залишків
+remnant_armour1	designation	Броня станції Залишків
+remnant_armour2	designation	Броня станції Залишків
+remnant_armour3	designation	Броня станції Залишків
+remnant_weapon_platform1	designation	Платформа озброєння Залишків
+remnant_weapon_platform2	designation	Платформа озброєння Залишків
+remnant_weapon_platform3	designation	Платформа озброєння Залишків
+remnant_shield1	designation	Цитадель станції Залишків
+remnant_shield2	designation	Цитадель станції Залишків
+remnant_hangar1	designation	Ангар станції Залишків
+module_onslaught_armor_left	designation	Модуль „Наруч“
+module_onslaught_armor_right	designation	Модуль „Наруч“

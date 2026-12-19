@@ -1,0 +1,169 @@
+name,id,tags,planetary,decivRemove,script,desc,icon,order
+Урбанізоване суспільство,urbanized_polity,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.UrbanizedPolity,"Густий космополітичний центр населення: люди всіх верств живуть, працюють і вмирають у зведених один на одного житлових комплексах, торгових галереях і модульних майстернях.",graphics/icons/markets/urbanized_polity.png,130
+Промислове суспільство,industrial_polity,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.IndustrialPolity,Жвавий промисловий центр. Політика місцевого уряду заохочує процвітання промисловості за рахунок усіх інших турбот.,graphics/icons/markets/urbanized_polity.png,130
+Аграрне суспільство,rural_polity,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.RuralPolity,Малонаселена держава хуторів і замкнених містечок. У ці неспокійні часи до чужинців зазвичай ставляться з підозрою.,graphics/icons/markets/rural_polity.png,130
+Велика кількість біженців,large_refugee_population,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.LargeRefugeePopulation,"Відчайдушні біженці, що тікали від якоїсь катастрофи, опинилися тут. Біженці живуть на дні суспільства з малими шансами на покращення, обтяжуючи місцеву інфраструктуру напівлегальним становищем. Загальне виробництво зменшене. Серед тих, хто намагається втекти від убогих умов життя, імовірно, знайдеться більше потенційних членів екіпажу.",graphics/icons/markets/refugee_population.png,140
+Вольтурнійські омарові загони,volturnian_lobster_pens,"show_in_codex, codex_unlockable",TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Суміш кількох видів зі Старої Землі та трохи уяви дали цю істоту, що росте на волі в гнітючих глибинах морського дна Вольтурна. Кажуть, смак винятковий.",graphics/icons/markets/lobster_pens.png,137
+Попит на пороки,vice_demand,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.ViceDemand,Попит на товари для пороків тут незвично високий.,graphics/icons/markets/vice_demand.png,145
+Організована злочинність,organized_crime,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.OrganizedCrime,Злочинна діяльність виробляє наркотики й вилучені органи. Збільшує попит на ручну зброю (з боку різних кримінальних босів і місцевих громадян) і морпіхів (з боку місцевої влади).,graphics/icons/markets/organized_crime.png,148
+Прикордоння,frontier,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Frontier,"Далеко від космополітичних центрів населення закони прикордоння — лише виживання, самостійність і найнеобхідніше. Збільшений попит на зброю й припаси, зменшений — на предмети розкоші.",graphics/icons/markets/frontier.png,130
+Центр розбирання кораблів,shipbreaking_center,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.ShipbreakingCenter,Великий центр розбирання кораблів у цьому регіоні Сектору: сюди здають на злам корпуси флоти великих фракцій та багато інших клієнтів із основних світів Сектору.,graphics/icons/markets/shipbreaking.png,360
+Торговий центр,trade_center,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.TradeCenter,"Великий торговий центр: торгові судна з усього Сектору пристають тут, сподіваючись знайти покупця на свій товар і щось, що можна купити з вигодою.",graphics/icons/markets/trade_center.png,280
+Здичавіла колонія,decivilized,,,,com.fs.starfarer.api.impl.campaign.econ.Decivilized,"Тут немає стабільного уряду. Цивілізація зруйнована, а кількість населення фактично невідома, хоча виявляють групи вцілілих, бандитів і мародерів.",graphics/icons/markets/decivilized.png,130
+Здичавіле населення,decivilized_subpop,,,,com.fs.starfarer.api.impl.campaign.econ.DecivilizedSubpop,"Цивілізацію повернули до частини $market, часто під дулом гауссівки. Проте фактично невідома кількість вцілілих, бандитів і мародерів усе ще лишається на околицях.",graphics/icons/markets/decivilized.png,130
+Покинута станція,abandoned_station,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.AbandonedStation,Ця станція покинута.,graphics/icons/markets/abandoned.png,130
+Кустарна промисловість,cottage_industry,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.CottageIndustry,"$Market має значну базу низькотехнологічної, трудомісткої легкої промисловості. Збільшує попит на прості органічні палива й матеріали, забезпечує неефективне, хоч і чарівно ручної роботи постачання побутових товарів.",graphics/icons/markets/cottage_industry.png,230
+Форпост,outpost,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Outpost,"$Market керується майже як гарнізон або великий космічний корабель, із жорсткою офіційною командною структурою. Це підвищує стабільність, але потребує частини персоналу для вирішення питань внутрішньої безпеки.",graphics/icons/markets/outpost.png,130
+Луддитська більшість,luddic_majority,"show_in_codex, codex_unlockable",,TRUE,com.fs.starfarer.api.impl.campaign.econ.LuddicMajority,,graphics/icons/markets/luddic_majority.png,142
+Приховані мінні поля,stealth_minefields,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.StealthMinefields,Мережа прихованих мін забезпечує $market захист від надокучливих чужинців. Підвищує стабільність.,graphics/icons/markets/stealth_mines.png,510
+Столиця регіону,regional_capital,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.RegionalCapital,"Великий центр управління, безпеки й логістики. Підвищує стабільність.",graphics/icons/markets/capital.png,500
+Вільний порт,free_market,show_in_codex,,TRUE,com.fs.starfarer.api.impl.campaign.econ.FreeMarket,"Місцева портова адміністрація майже не регулює, якими вантажами торгують. Контроль імміграції так само послаблений, що збільшує приплив людей, хоча іноді й сумнівнішого ґатунку. Через це інші фракції можуть дивитися на цю колонію з недовірою.",graphics/icons/markets/free_port.png,141
+Закрита імміграція,closed_immigration,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.ClosedImmigration,Офіційно імміграція до $market заборонена. На практиці це значно сповільнює загальну імміграцію й створює простір для діяльності певних видів злочинців.,graphics/icons/markets/vice_demand.png,142
+,,,,,,,,
+Непридатний для життя світ,uninhabitable,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldUninhabitable,"Безплідна планета: поверхня $market не здатна підтримувати органічне життя в звичному нам вигляді, а землеробство неможливе за межами герметичних штучних екосистем.",graphics/icons/markets/uninhabitable_wide.png,10
+Крижаний світ,ice,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldIce,"Середня температура $market значно нижча за точку замерзання води, а деякі поширені земні атмосферні гази випадають снігом. Замети й льодовики легких летких елементів можна збирати.",graphics/icons/markets/ice_world_wide.png,10
+Пустельний світ,desert,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldDesert,"$Market: пустельна планета. Ксерофільна біосфера підтримує атмосферу, придатну для дихання з легкою маскою. Землеробство майже неможливе.",graphics/icons/markets/desert_world_wide.png,10
+Посушливий світ,arid,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldArid,"$Market вкрита безкраїми сухими рівнинами й пустками. Води мало, а землеробство великого масштабу складне.",graphics/icons/markets/arid_world_wide.png,10
+Водяний світ,water,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldWater,"Клімат $market гостинний, але землеробство здебільшого обмежене аквакультурою, а для будь-якого розвитку поселень і промисловості потрібна високоспеціалізована інфраструктура.",graphics/icons/markets/water_world_wide.png,10
+Світ джунглів,jungle,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldJungle,"$Market — вологий, теплий світ джунглів, укритий буйною рослинністю й екзотичними формами життя, що ускладнює землеробство й підтримку постійної інфраструктури.",graphics/icons/markets/jungle_world_wide.png,10
+Земноподібний світ,terran,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldTerran,"$Market найближча до умов Старої Землі з усіх, що є в Секторі, і забезпечує ідеальні умови для землеробства й поселення.",graphics/icons/markets/terran_world_wide.png,10
+Безплідний пограничний світ,barren_marginal,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldBarrenMarginal,"Недоброзичливі й суворі умови зовні на $market ледь переносні для людини з повітряною маскою та захисним спорядженням, хоча деякі штучно виведені лишайники для терраформування вважають їх досить прийнятними.",graphics/icons/markets/barren_desert_wide.png,10
+Сутінковий світ,twilight,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldTwilight,"Припливно замкнений до своєї зорі, або майже так, $market — терраформований світ із днями завдовжки як пори року. Різниця температур між днем і ніччю відповідно сувора навіть для штучно виведеного земного життя. Острови „цивілізованих“ м’яких біомів підтримуються завдяки розумному використанню сонячних екранів і дзеркал.",graphics/icons/markets/twilight_terran_world.png,10
+Світ тундри,tundra,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldTundra,"Терраформування принесло земне життя на $market, але світ лишається таким холодним, як найглибші льодовикові періоди Землі. Хоча мільйони квадратних кілометрів вкриті льодовиками, є також провінції тайги й хвилясті степи, де панують теплі умови.",graphics/icons/markets/tundra_terran_wide.png,10
+Кріовулканічний світ,cryovolcanic,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.WorldUninhabitable,"Світ, замерзлий глибше за найглибший холод: метановий сніг падає на гори водяного льоду, а вулкани вивергають аміак. Зоряне випромінювання розщеплює леткі речовини, утворюючи атмосферу з легких газів, як-от азот і кисень, тоді як водень вилітає в космос.",graphics/icons/markets/cryo_world_wide.png,10
+,,,,,,,,
+Дисидентське населення,dissident,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Dissident,"$Market — смітник для дисидентів, бунтарів, вільнодумців, митців та інших порушників спокою. Збільшує попит на зброю та морпіхів для приборкання черні. Збільшує доступність екіпажу через еміграцію.",graphics/icons/markets/dissidents.png,139
+Штаб-квартира,headquarters,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Headquarters,"$Market — центр військового командування й логістики правлячої держави. Підвищує стабільність ринку.
+
+Підвищує якість і кількість офіцерів у флотах $market.",graphics/icons/markets/headquarters.png,360
+Гідропонний комплекс,hydroponics_complex,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Hydroponics,"Герметичні агровиробничі комплекси із замкненою біосферою, що дозволяють вирощувати їжу на орбіті або на поверхні непривітних світів. Для роботи потрібні екіпаж, органічне живильне середовище та важке обладнання для обслуговування.",graphics/icons/markets/hydroponics.png,120
+,,,,,,,,
+Населення,population_1,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,Тут постійно живуть лише десятки людей.,graphics/icons/markets/population01.png,20
+Населення,population_2,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,На $marketName мешкають лише сотні людей.,graphics/icons/markets/population02.png,20
+Населення,population_3,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,Тисячі людей називають $marketName домом.,graphics/icons/markets/population03.png,20
+Населення,population_4,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,На $marketName живуть десятки тисяч людей.,graphics/icons/markets/population04.png,20
+Населення,population_5,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,$MarketName — дім для сотень тисяч людей.,graphics/icons/markets/population05.png,20
+Населення,population_6,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,Населення $marketName налічує мільйони.,graphics/icons/markets/population06.png,20
+Населення,population_7,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,$MarketName — світ десятків мільйонів.,graphics/icons/markets/population07.png,20
+Населення,population_8,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,$MarketName — один із небагатьох світів Сектору з населенням у сотні мільйонів.,graphics/icons/markets/population08.png,20
+Населення,population_9,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,"Дорогоцінний прихисток людства в небезпечній галактиці, $marketName — дім для мільярдів душ.",graphics/icons/markets/population09.png,20
+Населення,population_10,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Population,"$MarketName — домінантний центр населення Сектору, суперник Старої Землі за кількістю людей: десятки мільярдів.",graphics/icons/markets/population10.png,20
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+# event-related market conditions,,,,,,,,
+Нестача їжі,event_food_shortage,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.FoodShortage,"На $market тимчасово бракує їжі.
+- Стабільність знижена на $stabilityPenalty
+- Щоб покінчити з нестачею, потрібно приблизно $neededFood одиниць їжі
+- Ціни на їжу зросли через зменшення пропозиції
+- Збільшена репутація та досвід від продажу їжі",graphics/icons/markets/food_shortage.png,1000
+Недавні заворушення,recent_unrest,show_in_codex,,TRUE,com.fs.starfarer.api.impl.campaign.econ.RecentUnrest,"$Market нещодавно пережила бурхливі події, що тривало впливають на стабільність.",graphics/icons/markets/recent_unrest.png,2000
+Збій торгівлі,event_trade_disruption,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.TradeDisruption,"Торгові флоти, що прямують на $market або з неї, зазнають значних втрат. Імовірно, винні піратство чи війна.
+
+Ці товари зазнають впливу:
+$commoditySummary",graphics/icons/markets/trade_disruption.png,1100
+Контрабанда,event_smuggling,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Smuggling,"На $market відбувається інтенсивна контрабанда.
+
+- Стабільність знижена на $smugglingPenalty",graphics/icons/markets/smuggling.png,1000
+Нагорода за систему,event_bounty,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.SystemBounty,,graphics/icons/markets/bounty.png,1000
+Бунтівне ШІ-ядро,rogue_ai_core,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.RogueAICore,"На $market або поблизу діє бунтівне ШІ-ядро. Його довгострокові плани й амбіції, крім власного виживання, невідомі.
+
+Принаймні потреба остерігатися його можливих дій робить щоденну роботу менш ефективною та створює родючий ґрунт для тривожних чуток.",graphics/icons/markets/rogue_ai.png,1200
+Адміністратор ШІ-ядро (прихований),ai_core_admin,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.AICoreAdmin,Hidden condition to track when the core becomes un-removable. Does not need an icon.,graphics/icons/markets/rogue_ai.png,1000
+Піратська активність,pirate_activity,,,TRUE,com.fs.starfarer.api.impl.campaign.intel.bases.PirateActivity,"З’явилися ознаки, що пірати націлилися на судноплавство й колонії в цій системі: від тиску на портових інспекторів, щоб ті заплющували очі, до розбіжностей у вантажних маніфестах та іншої підвищеної кримінальної активності.
+
+Пірати, імовірно, мають базу десь відносно поблизу.",graphics/icons/markets/pirate_activity.png,1300
+Ворожа активність,hostile_activity,,,TRUE,com.fs.starfarer.api.impl.campaign.intel.events.HostileActivity,,graphics/icons/markets/pirate_activity.png,1350
+Перепочинок від піратства,piracy_respite,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.PiracyRespite,"Ця колонія переживає перепочинок від піратських грабунків, які інакше так поширені в Секторі.",graphics/icons/markets/respite40.png,1375
+Сталий уряд,established_polity,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.EstablishedPolity,,graphics/icons/markets/established_polity.png,1380
+Блокада,blockaded,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.Blockaded,"Система, де розташована ця колонія, перебуває в блокаді, а регулярне торгове судноплавство страждає від утисків чи гірше. Наслідки триватимуть, доки блокувальні сили не підуть або не будуть вщент розбиті.",graphics/icons/markets/blockade.png,1385
+Осередки Шляху Луддитів,pather_cells,,,TRUE,com.fs.starfarer.api.impl.campaign.intel.bases.LuddicPathCells,,graphics/icons/markets/pather_cells.png,1400
+,,,,,,,,
+# stand-alone conditions,,,,,,,,
+Збій торгівлі,shipping_disruption,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.ShippingDisruption,,graphics/icons/markets/trade_disruption.png,1000
+,,,,,,,,
+# misc,,,,,,,,
+Ретранслятор зв’язку (прихований),comm_relay,,,TRUE,com.fs.starfarer.api.impl.campaign.econ.CommRelayCondition,Hidden condition; does not need icon.,,
+,,,,,,,,
+,,,,,,,,
+# procgen conditions,,,,,,,,
+Придатний для життя,habitable,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.Habitable,Людські істоти можуть вижити без захисту в умовах поверхні $market.,graphics/icons/markets/habitable.png,21
+,,,,,,,,
+,,,,,,,,
+Розкидані руїни,ruins_scattered,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Цей світ лише злегка зачепив великий проєкт Домену перед Колапсом. Лишилися тільки розкидані зруйновані куполи, можливо, з втраченими схованками цінних матеріалів.",graphics/icons/markets/ruins_scattered.png,100
+Поширені руїни,ruins_widespread,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Поширені руїни, спалахи джерел радіації та характерний шорсткий радарний відгук споруд із пінокерамометалу можна знайти по всьому $market, свідчення невеликих, але цілеспрямованих зусиль колонізації з пізнього періоду експансії Домену.",graphics/icons/markets/ruins_widespread.png,100
+Обширні руїни,ruins_extensive,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Зруйновані міста розкинулися поверхнею $market, а з їхніх розбитих сердець розходяться вибоїсті дороги й розсипані лінії магрейла, що ведуть до скелетів фабрик, аквапонних куполів і веж зв’язку.",graphics/icons/markets/ruins_extensive.png,100
+Величезні руїни,ruins_vast,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"$Market вкрита безмежними руїнами: міста, фабрики, шахти, ферми, оселі. Мертвих страшенно багато, і вони переплетені з придатними до підйому матеріалами, товарами, інструментами й зброєю. Цей світ — гробниця гордині проєкту Домену з галактичної колонізації та гегемонії.",graphics/icons/markets/ruins_vast.png,100
+,,,,,,,,
+,,,,,,,,
+Холод,cold,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Низькі температури на $market вимагають спеціалізованого обладнання для звичайної роботи, ускладнюючи життєзабезпечення та інфраструктуру.",graphics/icons/markets/cold.png,25
+Лютий холод,very_cold,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Надзвичайний холод вимагає спеціалізованого обладнання та протоколів для безпечної роботи на $market, ускладнюючи логістику, життєзабезпечення й інфраструктуру.",graphics/icons/markets/cold_extreme.png,25
+,,,,,,,,
+Спека,hot,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Високі температури $market вимагають спеціалізованого обладнання для звичайної роботи, ускладнюючи життєзабезпечення та інфраструктуру.",graphics/icons/markets/hot.png,25
+Нестерпна спека,very_hot,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Нестерпна спека вимагає спеціалізованого обладнання й протоколів для безпечної роботи на $market, серйозно ускладнюючи логістику, життєзабезпечення й довгострокову стабільність інфраструктури.",graphics/icons/markets/hot_extreme.png,25
+,,,,,,,,
+,,,,,,,,
+Тектонічна активність,tectonic_activity,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Поверхня $market нестабільна й схильна до сильних землетрусів. Будь-які споруди потребують особливого підсилення, а будь-які земляні роботи пов’язані з великим ризиком.",graphics/icons/markets/tectonic.png,26
+Надзвичайна тектонічна активність,extreme_tectonic_activity,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Кора $market хаотично вирує від надзвичайних землетрусів і катастрофічних вулканічних подій. Будь-яка діяльність вимагатиме надзвичайної обережності та багаторазово резервованих систем попередження, щоб уникнути найгірших небезпек. Будівництво на цьому світі можна вважати лише напівпостійним.",graphics/icons/markets/tectonic_extreme.png,26
+,,,,,,,,
+,,,,,,,,
+Немає атмосфери,no_atmosphere,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"На $market немає помітної атмосфери. Її поверхня відкрита суворому космічному вивітрюванню, постійній мжичці радіації та мікрометеоритів.",graphics/icons/markets/atmosphere_none.png,27
+Розріджена атмосфера,thin_atmosphere,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,Розріджена атмосфера уперто чіпляється за поверхню $market.,graphics/icons/markets/atmosphere_thin.png,27
+Токсична атмосфера,toxic_atmosphere,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Атмосфера $market надзвичайно токсична й корозійна, роз’їдає незахищені поверхні й вимагає герметичного ущільнення всіх обжитих приміщень.",graphics/icons/markets/atmosphere_toxic.png,27
+Щільна атмосфера,dense_atmosphere,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Поверхня $market огорнута густою атмосферою: турбулентні вихори на її вершині й липкий кисіль біля найнижчої опори. Сенсори послаблені, а операції потрібно проводити з обережністю.",graphics/icons/markets/atmosphere_dense.png,27
+,,,,,,,,
+,,,,,,,,
+М’який клімат,mild_climate,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.MildClimate,"Клімат $market привітний і лагідний: легкий туман вітає кожен схід сонця, а потім відступає в м’які хмари, що привабливо сяють на кожному заході.",graphics/icons/markets/climate_mild.png,28
+Екстремальна погода,extreme_weather,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Жорстокі грози з блискавками шаленіють на небі $market. Хоч з орбіти це піднесена краса, на поверхні вони створюють суворі умови, роблячи транспорт і проживання вкрай незручними.",graphics/icons/markets/weather_extreme.png,28
+,,,,,,,,
+Низька гравітація,low_gravity,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.LowGravity,"Гравітація на поверхні $market надзвичайно низька, хоч і значно вища за нуль. Робочий процес і експлуатація (відносно) важкої техніки ускладнені нестандартними процедурами, потрібними для роботи в змінених умовах тертя, ваги й динаміки тиску.",graphics/icons/markets/gravity_low.png,24
+Висока гравітація,high_gravity,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.HighGravity,"Сила тяжіння на поверхні $market нищівно висока. Людям потрібні екзоскелети з приводом для звичайного руху, і навіть найпростіші дії виснажливі. Безперервне проживання в кращому разі виснажливе. Усі операції відбуваються з підвищеною небезпекою падінь і, якщо спеціальне проєктування не виконане з належною параноєю, структурного обвалу.",graphics/icons/markets/gravity_high.png,24
+,,,,,,,,
+Радіоактивне випромінювання,irradiated,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Поверхню $market спустошила радіація. Будь-яка жива істота мусить перебувати в екранованому середовищі, щоб довго тут прожити. Незахищені схеми та наномасштабні матеріали чи механізми також швидко вийдуть з ладу в цих суворих умовах.",graphics/icons/markets/irradiated.png,29
+,,,,,,,,
+,,,,,,,,
+Ворожа біосфера,inimical_biosphere,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.LCAttractorLow,"Біосфера $market смертельна для незахищених людей. Хоч умови захоплюють біологів, поверхневих техніків стримують суворі карантинні протоколи під час виконання рутинних завдань.",graphics/icons/markets/inimical_biosphere.png,30
+,,,,,,,,
+"Поверхня, вкрита водою",water_surface,planet_search,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Це океанічний світ без суттєвої твердої поверхні для посадки, ходіння чи будівництва. Операції ускладнені потребою у спеціалізованій підготовці та обладнанні.",graphics/icons/markets/water_covered.png,31
+,,,,,,,,
+Слабке освітлення,poor_light,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,Світло первинної зорі $market дає цьому світу лише слабке освітлення й енергію.,graphics/icons/markets/poor_light.png,32
+Темрява,dark,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Поверхня $market темна й сповнена тіней, фактично не отримує освітлення від своєї зорі.",graphics/icons/markets/darkness.png,32
+,,,,,,,,
+Падіння метеоритів,meteor_impacts,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"Цей світ бомбардується жахливою швидкістю регулярними метеоритними дощами. Будь-який мешканець, хоч би й тимчасовий, мусить пильно стежити за небом. Будь-які постійні споруди найкраще закопувати глибоко й добре укріплювати.",graphics/icons/markets/meteor_impacts.png,33
+,,,,,,,,
+,,,,,,,,
+Забруднення,pollution,,,,com.fs.starfarer.api.impl.campaign.econ.Pollution,"Людська промисловість наповнила цей світ діоксинами, сполуками сірки, попелом і невпинним цокотом розпаду радіоактивного пилу. Уламки пластику чіпляються за осколки пінометалу, а небо настроєне на мертвий канал.",graphics/icons/markets/pollution.png,110
+,,,,,,,,
+,,,,,,,,
+Бідні поклади руди,ore_sparse,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Тут є кілька бідних родовищ руди, але вони становлять радше академічний, ніж промисловий інтерес, бо їх видобуток ледь окупається.",graphics/icons/markets/ore_sparse.png,50
+Помірні поклади руди,ore_moderate,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"$Market містить помірні родовища руди, які за відповідних економічних умов можна прибутково розробляти.",graphics/icons/markets/ore_moderate.png,50
+Рясні поклади руди,ore_abundant,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"На $market можна знайти великі, поширені й прибутково видобувні родовища руди.",graphics/icons/markets/ore_abundant.png,50
+Багаті поклади руди,ore_rich,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Багаті мінеральні родовища утворюють густу ґратку в корі $market, але для їх розробки з казковим прибутком потрібен амбітний промисловець.",graphics/icons/markets/ore_rich.png,50
+Надбагаті поклади руди,ore_ultrarich,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"На $market є мінеральні багатства, торкнуті Мідасом, понад найсміливіші мрії легендарних гірничих мегакорпорацій доби Домену.",graphics/icons/markets/ore_ultrarich.png,50
+,,,,,,,,
+,,,,,,,,
+Бідні поклади рідкісної руди,rare_ore_sparse,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Тут є кілька бідних родовищ трансплутонієвої руди, але вони становлять радше академічний, ніж промисловий інтерес, бо їх видобуток ледь окупається.",graphics/icons/markets/rareore_sparse.png,60
+Помірні поклади рідкісної руди,rare_ore_moderate,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"$Market містить скромні родовища трансплутонідів, які за наполегливої роботи й інвестицій можна прибутково розробити.",graphics/icons/markets/rareore_moderate.png,60
+Рясні поклади рідкісної руди,rare_ore_abundant,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"У корі $market лежать великі родовища трансплутонідів, достатні, щоб живити амбіції будь-якого гідного воєводи чи магната.",graphics/icons/markets/rareore_abundant.png,60
+Багаті поклади рідкісної руди,rare_ore_rich,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Товсті пласти трансплутонідів розкинулися з розкішною щедрістю в корі $market, обіцяючи велику й могутню силу тому, хто простягне руку й візьме їх.",graphics/icons/markets/rareore_rich.png,60
+Надбагаті поклади рідкісної руди,rare_ore_ultrarich,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Родовища трансплутонідів, що виблискують неймовірною щільністю на сенсорній сітці, віщують силу, яка могла б викувати могутні військові флоти, щоб спалити світи дотла, — або епоху пишноти й багатства для держави кришталевих веж, як у доколапсні цикли Домену.",graphics/icons/markets/rareore_ultrarich.png,60
+,,,,,,,,
+,,,,,,,,
+Сліди летких речовин,volatiles_trace,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Сліди летких речовин, що тут є, ледве варті збору.",graphics/icons/markets/volatiles_trace.png,40
+Розсіяні леткі речовини,volatiles_diffuse,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Тут є розсіяні леткі речовини, яких може вистачити для промислового видобутку.",graphics/icons/markets/volatiles_diffuse.png,40
+Рясні леткі речовини,volatiles_abundant,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,З $market можна економічно видобувати рясні леткі речовини.,graphics/icons/markets/volatiles_abundant.png,40
+Великі запаси летких речовин,volatiles_plentiful,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"$Market — джерело летких речовин розміром зі світ: багате, глибоке й потужне.",graphics/icons/markets/volatiles_plentiful.png,40
+,,,,,,,,
+,,,,,,,,
+Сліди органіки,organics_trace,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"$Market майже позбавлена запасів органіки, хоча певний видобуток можливий.",graphics/icons/markets/organics_trace.png,38
+Поширена органіка,organics_common,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,На $market є економічно придатні до розробки запаси органіки.,graphics/icons/markets/organics_common.png,38
+Рясна органіка,organics_abundant,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Річка багатства тече під поверхнею $market — для тих, хто знайде її й вичерпає.",graphics/icons/markets/organics_abundant.png,38
+Великі запаси органіки,organics_plentiful,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Резервуари цінної органіки проривають поверхню $market фонтанами над глибокими темними озерами, що обіцяють океани багатства просто під поверхнею.",graphics/icons/markets/organics_plentiful.png,38
+,,,,,,,,
+,,,,,,,,
+Бідні землі,farmland_poor,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Земна рослинність росте тут лише хирляво й втомлено. Щоб ці землі дали плоди, потрібні фермери з талантом, що дорівнює їхній відчайдушності.",graphics/icons/markets/farmland_poor.png,70
+Достатні землі,farmland_adequate,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Міцна, сумісна із земною біосфера дозволяє вести землеробство на $market.",graphics/icons/markets/farmland_adequate.png,70
+Багаті землі,farmland_rich,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"Поля $market обіцяють багатий урожай на нагороду фермерам, які обробляють ці родючі землі.",graphics/icons/markets/farmland_rich.png,70
+Надзвичайно родючі землі,farmland_bountiful,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.ResourceDepositsCondition,"$Market — справжній Едем: квітуча, буйна, пишна й сяйна рослинність. Гілки низько звисають під вагою плодів; поля золотого зерна мерехтять у трав’яному вітерці.",graphics/icons/markets/farmland_bountiful.png,70
+,,,,,,,,
+Орбітальна сонячна батарея,solar_array,"show_in_planet_list, planet_search",TRUE,,com.fs.starfarer.api.impl.campaign.econ.SolarArray,"Ця планета має на орбіті масив сонячних екранів або дзеркал, розумно розташованих, щоб наблизити умови її поверхні до земних норм.",graphics/icons/markets/solar_shade.png,101

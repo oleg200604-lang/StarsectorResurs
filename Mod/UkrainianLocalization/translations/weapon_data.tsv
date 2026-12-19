@@ -1,0 +1,354 @@
+lightmg	name	Легкий кулемет
+lightmg	primaryRoleStr	Ближня оборона
+lightdualmg	name	Легкий здвоєний кулемет
+lightdualmg	primaryRoleStr	Ближня оборона
+lightmortar	name	Легкий міномет
+lightmortar	primaryRoleStr	Проти броні
+lightmortar_fighter	name	#Легкий міномет (довга затримка, винищувач)
+lightmortar_fighter	primaryRoleStr	Проти броні (винищувач)
+vulcan	name	Вулкан
+vulcan	primaryRoleStr	Ближня оборона
+lightac	name	Легка автогармата
+lightac	primaryRoleStr	Проти щитів
+lightdualac	name	Легка здвоєна автогармата
+lightdualac	primaryRoleStr	Проти щитів
+lightag	name	Легкий штурмовий кулемет
+lightag	primaryRoleStr	Проти броні
+fragbomb	name	Міна близькості класу „Жало“ (винищувач)
+fragbomb	primaryRoleStr	Проти винищувачів (винищувач)
+clusterbomb	name	Касетний бомбовий відсік
+clusterbomb	primaryRoleStr	Удар
+bomb	name	Стандартний бомбовий відсік
+bomb	primaryRoleStr	Удар
+lightneedler	name	Легкий голкомет
+lightneedler	primaryRoleStr	Проти щитів
+railgun	name	Рейкотрон
+railgun	primaryRoleStr	Проти щитів
+shredder	name	Тампер
+shredder	primaryRoleStr	Універсальна
+heavymg	name	Важкий кулемет
+heavymg	primaryRoleStr	Проти щитів
+heavymortar	name	Важкий міномет
+heavymortar	primaryRoleStr	Проти броні
+flak	name	Зенітна гармата
+flak	primaryRoleStr	Ближня оборона (по площі)
+arbalest	name	Автогармата „Арбалет“
+arbalest	primaryRoleStr	Проти щитів
+dualflak	name	Здвоєна зенітна гармата
+dualflak	primaryRoleStr	Ближня оборона (по площі)
+chaingun	name	Штурмовий чейнґан
+chaingun	primaryRoleStr	Проти броні
+heavymauler	name	Важкий молот
+heavymauler	primaryRoleStr	Проти броні
+heavyac	name	Важка автогармата
+heavyac	primaryRoleStr	Проти щитів
+hveldriver	name	Гіпершвидкісний драйвер
+hveldriver	primaryRoleStr	Проти щитів
+heavyneedler	name	Важкий голкомет
+heavyneedler	primaryRoleStr	Проти щитів
+gauss	name	Гаусс-гармата
+gauss	primaryRoleStr	Проти щитів
+hephag	name	Штурмова гармата „Гефест“
+hephag	primaryRoleStr	Проти броні
+mark9	name	Автогармата Mark IX
+mark9	primaryRoleStr	Проти щитів
+devastator	name	Гармата „Девастатор“
+devastator	primaryRoleStr	Проти винищувачів (по площі)
+mjolnir	name	Гармата „Мйольнір“
+mjolnir	primaryRoleStr	Універсальна
+hellbore	name	Гармата „Геллбор“
+hellbore	primaryRoleStr	Проти броні
+multineedler	name	Штормовий голкомет
+multineedler	primaryRoleStr	Проти щитів
+reaper	name	Торпеда класу „Жнець“
+reaper	primaryRoleStr	Торпеда
+atropos	name	Торпедна стійка класу „Атропос“
+atropos	primaryRoleStr	Торпеда
+atropos_single	name	Торпеда класу „Атропос“ (одинична)
+atropos_single	primaryRoleStr	Торпеда
+hammer	name	Торпеда класу „Молот“
+hammer	primaryRoleStr	Торпеда
+hammer_single	name	Торпеда класу „Молот“ (одинична)
+hammer_single	primaryRoleStr	Торпеда
+swarmer	name	Пускова РМД „Сворм“
+swarmer	primaryRoleStr	Проти малих суден
+swarmer_fighter	name	Пускова РМД „Сворм“ (винищувач)
+swarmer_fighter	primaryRoleStr	Проти малих суден (винищувач)
+annihilator	name	Ракетна установка „Анігілятор“
+annihilator	primaryRoleStr	Проти броні
+annihilator_fighter	name	Ракетний под „Анігілятор“ (винищувач)
+annihilator_fighter	primaryRoleStr	Проти броні (винищувач)
+heatseeker	name	РСД „Саламандра“
+heatseeker	primaryRoleStr	Проти двигунів
+harpoon	name	РСД „Гарпун“
+harpoon	primaryRoleStr	Добивання
+harpoon_single	name	РСД „Гарпун“ (подвійна)
+harpoon_single	primaryRoleStr	Добивання
+breach	name	РМД „Брич“
+breach	primaryRoleStr	Проти броні
+sabot	name	РМД „Сабо“
+sabot	primaryRoleStr	Проти щитів
+sabot_single	name	РМД „Сабо“ (подвійна)
+sabot_single	primaryRoleStr	Проти щитів
+sabot_fighter	name	РМД „Сабо“ (одинична, винищувач)
+sabot_fighter	primaryRoleStr	Проти щитів (винищувач)
+gorgon	name	ДЕМ РМД „Горгона“
+gorgon	primaryRoleStr	Штурм / Добивання
+gorgon_payload	name	    Горгона - боєголовка
+gazer	name	ДЕМ РМД „Гейзер“
+gazer	primaryRoleStr	Придушення
+gazer_payload	name	    Гейзер - боєголовка
+harpoonpod	name	Под РСД „Гарпун“
+harpoonpod	primaryRoleStr	Добивання
+dragon	name	ДЕМ-торпеда „Драконівський вогонь“
+dragon	primaryRoleStr	Торпеда
+dragon_payload	name	    Драконівський вогонь - боєголовка
+gorgonpod	name	Под РМД „Горгона“
+gorgonpod	primaryRoleStr	Штурм / Добивання
+gazerpod	name	Под РМД „Гейзер“
+gazerpod	primaryRoleStr	Придушення
+breachpod	name	Под РМД „Брич“
+breachpod	primaryRoleStr	Проти броні
+sabotpod	name	Под РМД „Сабо“
+sabotpod	primaryRoleStr	Проти щитів
+salamanderpod	name	Под РСД „Саламандра“
+salamanderpod	primaryRoleStr	Проти двигунів
+annihilatorpod	name	Ракетний под „Анігілятор“
+annihilatorpod	primaryRoleStr	Тиск
+pilum	name	Пускова РВД „Пілум“
+pilum	primaryRoleStr	Підтримка здалеку
+phasecl	name	Пускова установка зарядів близькості
+phasecl	primaryRoleStr	Тиск / Проти винищувачів
+phasecl_bomber	name	Пускова установка зарядів близькості (винищувач)
+phasecl_bomber	primaryRoleStr	Удар (винищувач)
+jackhammer	name	Джекхаммер
+jackhammer	primaryRoleStr	Торпеда
+typhoon	name	Пускова „Тайфун“
+typhoon	primaryRoleStr	Торпеда
+cyclone	name	Пускова „Циклон“
+cyclone	primaryRoleStr	Торпеда
+pilum_large	name	Катапульта РВД „Пілум“
+pilum_large	primaryRoleStr	Підтримка здалеку
+hurricane	name	Пускова MIRV „Ураган“
+hurricane	primaryRoleStr	Добивання
+dragonpod	name	Торпедний под „Драконівський вогонь“
+dragonpod	primaryRoleStr	Торпеда
+hydra	name	Пускова МДЕМ „Гідра“
+hydra	primaryRoleStr	Універсальна
+hydra_payload	name	    Гідра - боєголовка
+squall	name	РСЗВ „Шквал“
+squall	primaryRoleStr	Придушення
+locust	name	Пускова РМД „Локуст“
+locust	primaryRoleStr	Проти малих суден
+hammerrack	name	Залп „Молотів“
+hammerrack	primaryRoleStr	Торпеда
+mininglaser	name	Гірничий лазер
+mininglaser	primaryRoleStr	Ближня оборона
+pdlaser	name	ПО-лазер
+pdlaser	primaryRoleStr	Ближня оборона
+taclaser	name	Тактичний лазер
+taclaser	primaryRoleStr	Універсальна
+ioncannon	name	Іонна гармата
+ioncannon	primaryRoleStr	Придушення
+ioncannon_fighter	name	Іонна гармата (довга затримка, винищувач)
+ioncannon_fighter	primaryRoleStr	Придушення (винищувач)
+irpulse	name	ІЧ-імпульсний лазер
+irpulse	primaryRoleStr	Універсальна
+irpulse_fighter	name	ІЧ-імпульсний лазер (довга затримка, винищувач)
+irpulse_fighter	primaryRoleStr	Універсальна (винищувач)
+lrpdlaser	name	ПО-лазер великої дальності
+lrpdlaser	primaryRoleStr	Ближня оборона
+pdburst	name	Імпульсний ПО-лазер
+pdburst	primaryRoleStr	Ближня оборона
+pdburst_fighter	name	Імпульсний ПО-лазер (довга затримка, винищувач)
+pdburst_fighter	primaryRoleStr	Ближня оборона (винищувач)
+amblaster	name	Антиматерійний бластер
+amblaster	primaryRoleStr	Удар
+phasebeam	name	Фазова піка
+phasebeam	primaryRoleStr	Універсальна
+gravitonbeam	name	Гравітонний промінь
+gravitonbeam	primaryRoleStr	Придушення
+irautolance	name	ІЧ-автопіка
+irautolance	primaryRoleStr	Універсальна
+pulselaser	name	Імпульсний лазер
+pulselaser	primaryRoleStr	Універсальна
+miningblaster	name	Гірничий бластер
+miningblaster	primaryRoleStr	Проти броні
+heavyblaster	name	Важкий бластер
+heavyblaster	primaryRoleStr	Універсальна
+kineticblaster	name	Кінетичний бластер
+kineticblaster	primaryRoleStr	Проти щитів
+heavyburst	name	Важкий імпульсний лазер
+heavyburst	primaryRoleStr	Ближня оборона
+ionpulser	name	Іонний пульсатор
+ionpulser	primaryRoleStr	Придушення
+ionbeam	name	Іонний промінь
+ionbeam	primaryRoleStr	Придушення
+plasma	name	Плазмова гармата
+plasma	primaryRoleStr	Універсальна
+hil	name	Лазер високої інтенсивності
+hil	primaryRoleStr	Проти броні
+autopulse	name	Автоімпульсний лазер
+autopulse	primaryRoleStr	Універсальна
+guardian	name	ПО-система „Паладин“
+guardian	primaryRoleStr	Ближня оборона
+tachyonlance	name	Тахіонна піка
+tachyonlance	primaryRoleStr	Придушення
+gigacannon	name	Гігагармата
+gigacannon	primaryRoleStr	Удар
+minipulser	name	Мінипульсатор
+minipulser	primaryRoleStr	Проти щитів
+shockrepeater	name	Шоковий репітер
+shockrepeater	primaryRoleStr	Ближня оборона
+riftlance	name	Піка розлому
+riftlance	primaryRoleStr	Універсальна
+riftlance_minelayer	name	Мінний засіб піки розлому
+riftbeam	name	Промінь розлому
+riftbeam	primaryRoleStr	Ближня оборона
+riftbeam_minelayer	name	Мінний засіб променя розлому
+cryoflux	name	Кріополум’яметь
+cryoflux	primaryRoleStr	Універсальна
+cryoblaster	name	Кріобластер
+cryoblaster	primaryRoleStr	Універсальна
+disintegrator	name	Дезінтегратор
+disintegrator	primaryRoleStr	Проти броні
+riftcascade	name	Випромінювач каскаду розломів
+riftcascade	primaryRoleStr	Універсальна
+riftcascade_minelayer	name	Мінний засіб каскаду розломів
+vpdriver	name	Нестабільний часточковий драйвер
+vpdriver	primaryRoleStr	Проти щитів
+realitydisruptor	name	Руйнівник реальності
+realitydisruptor	primaryRoleStr	Придушення
+amsrm	name	Пускова антиматерійних РМД
+amsrm	primaryRoleStr	Проти малих суден
+resonatormrm	name	Пускова РСД „Резонатор“
+resonatormrm	primaryRoleStr	Проти щитів
+rifttorpedo	name	Пускова торпед розлому
+rifttorpedo	primaryRoleStr	Керована торпеда
+swarm_launcher	name	Пускова установка рою
+swarm_launcher	primaryRoleStr	Особлива
+seeker_fragment	name	Фрагмент-шукач
+seeker_fragment	primaryRoleStr	Універсальна
+kinetic_fragments	name	Кінетичні фрагменти
+kinetic_fragments	primaryRoleStr	Проти щитів
+unstable_fragment	name	Нестабільний фрагмент
+unstable_fragment	primaryRoleStr	Проти винищувачів (по площі)
+devouring_swarm	name	Рій дефабрикації
+devouring_swarm	primaryRoleStr	Проти броні
+voltaic_discharge	name	Вольтаїчний розряд
+voltaic_discharge	primaryRoleStr	Ближня оборона
+neutron_torpedo	name	Нейтронна торпеда
+neutron_torpedo	primaryRoleStr	Протищитова торпеда
+light_mass_driver	name	Легкий масдрайвер
+light_mass_driver	primaryRoleStr	Проти щитів
+heavy_mass_driver	name	Важкий масдрайвер
+heavy_mass_driver	primaryRoleStr	Проти щитів
+neoferric_quadcoil	name	Неоферитний квадрокотушковий
+neoferric_quadcoil	primaryRoleStr	Проти броні
+voltaic_cannon	name	Вольтаїчна гармата
+voltaic_cannon	primaryRoleStr	Придушення
+voidblaster	name	Войдбластер
+voidblaster	primaryRoleStr	Проти броні
+pseudoparticle_jet	name	Псевдочасточковий струмінь
+pseudoparticle_jet	primaryRoleStr	Проти щитів
+assaying_rift	name	Ненаситний розлом
+assaying_rift	primaryRoleStr	Універсальна
+rift_lightning	name	Блискавка розлому
+rift_lightning	primaryRoleStr	Універсальна / Ближня оборона
+rift_lightning_minelayer	name	Мінний засіб блискавки розлому
+abyssal_glare	name	Безодній відблиск
+abyssal_glare	primaryRoleStr	Універсальна
+inimical_emanation	name	Ворожа еманація
+inimical_emanation	primaryRoleStr	Придушення / Ближня оборона
+vortex_launcher	name	Вируючий локус
+vortex_launcher	primaryRoleStr	Особлива
+interdictorbeam	name	Промінь-інтердиктор
+canister_flak	name	Контейнерна зеніт-картеч
+flarelauncher1	name	Пускова ракетниця 1
+flarelauncher2	name	Пускова хибних ракет
+flarelauncher21	name	Пускова хибних ракет (одинична)
+flarelauncher3	name	Пускова ракет-шукачів
+motelauncher	name	Пускова часток
+motelauncher_hf	name	Пускова часток
+minelayer1	name	Мінний засіб
+minelayer2	name	Важкий мінний засіб
+od_bomblauncher	name	Бомбомет пристрою „Оріон“
+nb_bomblauncher	name	Бомбомет „Нова-бурст“
+tpc	name	Термоімпульсна гармата
+tpc	primaryRoleStr	Універсальна
+heavy_adjudicator	name	Важкий „Арбітр“
+heavy_adjudicator	primaryRoleStr	Проти броні (по площі)
+terminator_missile	name	Конверсія ракет Термінатора
+terminator_missile	primaryRoleStr	Ракета
+pusherplate_lt	name	Штовхальна плита (низькі технології)
+pusherplate_lt_small	name	Штовхальна плита (низькі технології, мала)
+pusherplate_nova	name	Штовхальна плита (Залишки, Нова)
+sensordish	name	Сенсорна тарілка
+lidardish	name	Лідарна тарілка
+lidardish	primaryRoleStr	Особлива
+novalaser	name	Лазер „Нова“
+novalaser	primaryRoleStr	Особлива
+blinker_red	name	Червоний маячок
+blinker_green	name	Зелений маячок
+lights_buffalo	name	Вогні - Баффало
+lights_hound	name	Вогні - Гаунд
+targetinglaser1	name	Цілевказівний лазер - червоний
+targetinglaser1	primaryRoleStr	Особлива
+targetinglaser2	name	Цілевказівний лазер - зелений
+targetinglaser2	primaryRoleStr	Особлива
+targetinglaser3	name	Цілевказівний лазер - подвійний червоний безперервний
+targetinglaser3	primaryRoleStr	Особлива
+heavymg	customPrimary	Атакуватиме ракети, якщо в зоні дії немає інших цілей.
+devastator	customPrimary	Кожен снаряд має запал, що спрацьовує на випадковій відстані, тож залп стає дедалі смертоноснішим на ближчих дистанціях.\n\nАтакуватиме ракети, якщо в зоні дії немає інших цілей.
+breach	customPrimary	Кожна ракета завдає додатково %s шкоди броні. Цю шкоду броня не зменшує.
+breachpod	customPrimary	Кожна ракета завдає додатково %s шкоди броні. Цю шкоду броня не зменшує.
+sabot	customPrimary	Влучання підбоєприпасів у корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи %s шкоди ЕМІ.
+sabot_single	customPrimary	Влучання підбоєприпасів у корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи %s шкоди ЕМІ.
+sabot_fighter	customPrimary	Влучання підбоєприпасів у корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи %s шкоди ЕМІ.
+sabotpod	customPrimary	Влучання підбоєприпасів у корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи %s шкоди ЕМІ.
+gorgon	customPrimary	Коли ракета наближається до цілі, вона випускає потужний лазерний імпульс, завдаючи приблизно %s енергетичної шкоди короткою чергою. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+dragon	customPrimary	Коли ракета наближається до цілі, вона випускає потужний лазерний імпульс, завдаючи приблизно %s енергетичної шкоди короткою чергою. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+dragonpod	customPrimary	Коли ракета наближається до цілі, вона випускає потужний лазерний імпульс, завдаючи приблизно %s енергетичної шкоди короткою чергою. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+gazer	customPrimary	Ракета випускає гравітонний промінь у ціль, завдаючи приблизно %s кінетичної шкоди протягом %s с. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+gorgonpod	customPrimary	Коли ракета наближається до цілі, вона випускає потужний лазерний імпульс, завдаючи приблизно %s енергетичної шкоди короткою чергою. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+gazerpod	customPrimary	Кожна ракета випускає гравітонний промінь у ціль, завдаючи приблизно %s кінетичної шкоди протягом %s с. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+pilum	customPrimary	Влучання другого ступеня по щитах мають шанс спричинити дугу на зброю та двигуни, завдаючи %s шкоди ЕМІ. Шанс пробити щити залежить від рівня жорсткого флюксу цілі.
+pilum_large	customPrimary	Влучання другого ступеня по щитах мають шанс спричинити дугу на зброю та двигуни, завдаючи %s шкоди ЕМІ. Шанс пробити щити залежить від рівня жорсткого флюксу цілі.
+phasecl	customPrimary	Не залежить від модифікаторів швидкості, прискорення та часу польоту ракет.
+cyclone	customPrimary	Система розгону прискорює торпеду до максимальної швидкості ще до виходу з пускової труби.
+hydra	customPrimary	Ракета розпадається на %s підбоєприпасів, які намагаються обійти ціль з флангів. Кожен випускає потужний лазерний імпульс, завдаючи приблизно %s енергетичної шкоди короткою чергою. На цю шкоду впливають модифікатори шкоди ракет, а не енергетичної зброї.
+squall	customPrimary	Після короткої початкової фази наведення ракета стає некерованою. Влучаючи в щити, активується резонатор, що збільшує базову шкоду на %s.
+taclaser	customPrimary	Підсвічує ціль і передає дані наведення, збільшуючи всю шкоду по корпусу та броні на %s / %s / %s / %s залежно від кількості тактичних лазерів, що влучають у корпус або броню цілі. Максимум досягається при 4 і більше променях.
+ioncannon	customPrimary	Влучання в корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи додаткової шкоди, що дорівнює початковому влучанню.
+ioncannon_fighter	customPrimary	Влучання в корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи додаткової шкоди, що дорівнює початковому влучанню.
+ionpulser	customPrimary	Влучання в корпус або броню мають %s шанс спричинити дугу на зброю та двигуни, завдаючи додаткової шкоди, що дорівнює початковому влучанню.
+gravitonbeam	customPrimary	Порушує роботу щитів цілі, збільшуючи всю шкоду по щитах на %s від одного повнопотужного гравітонного променя, на %s від двох і на %s від трьох і більше, що влучають у щити одночасно.
+gravitonbeam	customAncillary	Гравітаційні ефекти уповільнюють ціль і зсувають її з курсу. Ефект невеликий і найпомітніший проти винищувачів і ракет.
+miningblaster	customPrimary	Кожен заряд завдає додатково %s шкоди броні. Цю шкоду броня не зменшує.
+ionbeam	customPrimary	Влучання в корпус або броню періодично спричиняють дуги на зброю та двигуни, завдаючи додаткової шкоди ЕМІ та енергетичної шкоди. Влучання в щити мають шанс породити дугу, що пробиває щит, залежно від рівня жорсткого флюксу цілі.
+plasma	customPrimary	Система наведення не здатна супроводжувати винищувачі при локальному/автоматичному керуванні.
+guardian	customPrimary	Якщо всі підпромені влучають у ціль поруч один з одним, ефект розколювання створює вибух, що завдає до 100 одиниць осколкової шкоди іншим цілям поблизу.
+tachyonlance	customPrimary	Влучання в корпус або броню часто спричиняють дуги на зброю та двигуни, завдаючи додаткової шкоди ЕМІ та енергетичної шкоди. Влучання в щити мають шанс породити дугу, що пробиває щит, залежно від рівня жорсткого флюксу цілі.
+shockrepeater	customPrimary	Випускає дугу ЕМІ по найближчій цілі поблизу поточного напрямку зброї. Дуга завжди влучає.
+riftbeam	customPrimary	Створює розломи простору-часу вздовж променя, націлені на ворожі ракети та винищувачі поблизу. Кожен розлом завдає цілям поблизу до %s енергетичної шкоди.
+disintegrator	customPrimary	Кожен постріл завдає додатково 1000 шкоди броні протягом 10 с. Цю шкоду броня не зменшує, а при влучанні у винищувачі вона може пройти на корпус після знищення броні.
+riftcascade	customPrimary	Створює розломи простору-часу при влучанні. Чим коротша дистанція пострілу, тим більше розломів з’являється. Кожен розлом завдає цілям поблизу від %s до %s енергетичної шкоди, причому кожен наступний розлом сильніший.
+vpdriver	customPrimary	Постріли можуть втратити когезію й розсіятися. %s пострілів досягають половини максимальної дальності, а %s пострілів досягають повної дальності.
+realitydisruptor	customPrimary	Під час польоту снаряд випускає дуги ЕМІ по ворожих цілях поблизу. Показана шкода відноситься до дуг ЕМІ; сам снаряд шкоди не завдає й пролітає над кораблями. Ремонт зброї та двигунів на уражених кораблях триває на %s довше протягом %s с.
+swarm_launcher	customPrimary	Потребує модифікації „%s“ і витрачає %s фрагментів на кожен запущений рій. Може керувати одночасно до %s роїв, але запускає нові лише після вичерпання наявних.
+swarm_launcher	customAncillary	Цю зброю не можна вести вручну, вона завжди запускає рої, щойно це стає можливим.
+seeker_fragment	customPrimary	Потребує модифікації „%s“ і витрачає %s фрагментів за постріл.
+kinetic_fragments	customPrimary	Потребує модифікації „%s“ і витрачає %s фрагментів за постріл. Вторинні фрагменти завдають %s кінетичної шкоди за влучання.
+unstable_fragment	customPrimary	Потребує модифікації „%s“ і витрачає %s фрагмент за постріл. Після короткої початкової фази наведення стає некерованим.
+devouring_swarm	customPrimary	Потребує модифікації „%s“ і щонайменше %s фрагментів за постріл. Не завдає шкоди щитам.
+devouring_swarm	customAncillary	Рій фрагментів атакує ціль, прогризаючи її броню та розбираючи корпус, щойно він відкритий, створюючи нові фрагменти, що повертаються до рою корабля-носія.
+voltaic_discharge	customPrimary	Потребує модифікації „%s“ і щонайменше %s активних фрагментів. Випускає залп дуг ЕМІ по цілях поблизу. Дуги завжди влучають.
+voltaic_cannon	customPrimary	Влучання в корпус або броню породжують велику кількість дуг ЕМІ. Влучання в щити мають шанс породити дуги ЕМІ, що пробивають щит, залежно від рівня жорсткого флюксу цілі.
+voidblaster	customPrimary	Завдає %s шкоди щитам, хоча не є променевою зброєю.
+assaying_rift	customPrimary	При влучанні в корпус або броню лікує одну з проєкцій Огорнутого Мешканця на полі бою на 1000 одиниць.
+assaying_rift	customAncillary	Погано вивчена властивість простору-часу не дозволяє утворитися більш ніж 10 активним розломам одночасно від усієї зброї на полі бою. Це обмеження не стосується Огорнутого Мешканця.
+rift_lightning	customPrimary	Випускає дугу ЕМІ по цілі та відкриває розлом, що завдає шкоди по площі навколо точки влучання. Дуга може схибити залежно від точного напрямку зброї й може пролітати над дружніми кораблями.
+abyssal_glare	customPrimary	Створює вибухи, що завдають до 100 одиниць енергетичної шкоди всім цілям поблизу, включно з тією, у яку влучає промінь.
+inimical_emanation	customPrimary	Стріляє по найближчій цілі поблизу поточного напрямку зброї. Може вражати кораблі у фазовому режимі. Завжди влучає та вражає зброю й двигуни кораблів. Влучання в корпус або броню подовжує ремонт зброї та двигунів на %s протягом %s с.
+vortex_launcher	customPrimary	Запускає Огорнутий Вир, який шукатиме найближчі цілі й товктиме їх, а зрештою вибухне, завдаючи до 2000 одиниць енергетичної шкоди по площі.
+heavy_adjudicator	customPrimary	Кожен снаряд має детонатор наближення й при вибуху завдає шкоди на великій площі.\n\nАтакуватиме ракети, якщо в зоні дії немає інших цілей.
