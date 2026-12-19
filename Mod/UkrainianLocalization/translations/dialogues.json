@@ -3008,6 +3008,30 @@
 			"options": "0:tOff_podsCont:Далі",
 			"text": "$faction $personRank замовкає й дивиться кудись за кадр. „А ці вантажні капсули? Зараз перевірю... Так, у них незаконний вантаж. Не ваш? Ні? Чудово. Тоді конфіскуємо вміст“."
 		},
+		"tOffComply": {
+			"options": "0:tOff_scan_continue:Далі",
+			"text": "Ви наказуєте ввімкнути транспондер і чекаєте, поки завершиться сканування вантажу."
+		},
+		"tOffComply2": {
+			"options": "0:tOff_scan_continue:Далі",
+			"text": "Ви чекаєте, поки завершиться сканування вантажу."
+		},
+		"tOffPatrolOpenComm": {
+			"options": "0:tOff_comply:Увімкнути транспондер і підкоритися1:avoid_scan:Спробувати викрутитися словами2:tOff_refuse:Відмовитися й перервати зв'язок"
+		},
+		"tOffPatrolOpenCommNotFirstTime": {
+			"options": "#0:tOff_notFirstTimeCont:ДаліcutCommLinkNoText:Далі"
+		},
+		"tOffPatrolOpenCommTOn": {
+			"options": "0:tOff_comply2:Дозволити сканування1:avoid_scan:Спробувати викрутитися словами2:tOff_refuse:Відмовитися й перервати зв'язок"
+		},
+		"tOffPatrolOpenCommUnknown": {
+			"options": "0:tOff_comply:Увімкнути транспондер і підкоритися1:avoid_scan:Спробувати викрутитися словами2:tOff_refuse:Відмовитися й перервати зв'язок"
+		},
+		"tOffPatrolOpenCommWeirdHulls": {
+			"options": "CGRpatrol_weirdModsEnd2unknown:„Щось не так, $post?“",
+			"text": "„Перебувати з вимкненим транспондером у просторі $faction заборонено—“ $post раптом широко розплющує очі, побачивши червоний спалах на додатковому дисплеї. „Святе пневма“, — ахкає $heOrShe."
+		},
 		"piratesGaveCargoConfirmed": {
 			"text": "$PersonRank $personLastName задоволений вашою пропозицією й перериває зв'язок. Коли екіпаж виштовхує потрібні ящики через шлюз, піратський флот дозволяє вам відійти."
 		},
