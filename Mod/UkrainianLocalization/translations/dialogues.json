@@ -1447,6 +1447,44 @@
 		"LPTcheckCompletion": {
 			"options": "lpt_deliverContinue:Продовжити"
 		},
+		"LPTcheckCompletionBeholder2": {
+			"options": "lpt_deliverNonMarketContinue:Продовжити"
+		},
+		"LPTcheckCompletionContGeneric": {
+			"options": "marketCmd_checkDebtContinue:Продовжити",
+			"text": "Інтендант доповідає: прочан, яких ви забрали з $lpt_sourceName й доправили до місцевої луддитської святині, пересадили на цивільний шатл."
+		},
+		"LPTcheckCompletionContPoor": {
+			"options": "marketCmd_checkDebtContinue:Продовжити",
+			"text": "Вам доповідають, що прочан, яких ви привезли з $lpt_sourceName, пересадили на цивільний шатл для безоплатного перевезення вірян із невеликими статками. Хочете ви того чи ні, за вашу доброчинність вони пообіцяли молитися за вас."
+		},
+		"LPTcheckCompletionContRich": {
+			"options": "marketCmd_checkDebtContinue:Продовжити",
+			"text": "Інтендант доповідає: прочан, яких ви забрали з $lpt_sourceName, пересадили на приватний шатл, і вони прямують до $lpt_visitTargetName. Оплату вже переказано на ваш рахунок."
+		},
+		"LPTcheckCompletionContRichOneOff": {
+			"options": "marketCmd_checkDebtContinue:Продовжити",
+			"text": "Очільник прочан, яких ви привезли з $lpt_sourceName, наполягає, щоб „чудовий капітан“ провів $lpt_hisOrHer групу. „Капітане, вам варто відвідати $lpt_visitTargetNameShort“, — наполягає $lpt_heOrShe. „Колись я був невіруючим, але ця подорож цілковито змінює людину“. „Звісно, розумію: кожен має вирушити в таку подорож за власним бажанням“. $lpt_HeOrShe бездоганно всміхається, благочестиво жестикулює, а тоді пересідає на приватний шатл, який $lpt_heOrShe найняв, щоб доправити $lpt_himOrHer та $lpt_hisOrHer супутників до святині."
+		},
+		"LPTcheckNonMarketContGeneric": {
+			"options": "lpt_endingOut:Продовжити",
+			"text": "Інтендант доповідає: прочан, яких ви забрали з $lpt_sourceName й мали доправити до місцевої святині $lpt_visitTargetNameShort, пересадили на цивільний шатл."
+		},
+		"LPTcheckNonMarketContPoor": {
+			"options": "lpt_endingOut:Продовжити",
+			"text": "Вам доповідають, що прочан, яких ви привезли з $lpt_sourceName, пересадили на цивільний шатл для безоплатного перевезення вірян із невеликими статками. Хочете ви того чи ні, за вашу доброчинність вони пообіцяли молитися за вас."
+		},
+		"LPTcheckNonMarketContRich": {
+			"options": "lpt_endingOut:Продовжити",
+			"text": "Інтендант доповідає: прочан, яких ви забрали з $lpt_sourceName, пересадили на приватний шатл, і вони прямують до $lpt_visitTargetName. Оплату вже переказано на ваш рахунок."
+		},
+		"LPTcheckNonMarketContRichOneOff": {
+			"options": "lpt_endingOut:Продовжити",
+			"text": "Очільник прочан, яких ви привезли з $lpt_sourceName, наполягає, щоб „чудовий капітан“ провів $lpt_hisOrHer групу. „Капітане, вам варто побачити святиню“, — наполягає $lpt_heOrShe. „Колись я був невіруючим, але ця подорож цілковито змінює людину“. $lpt_HeOrShe бездоганно всміхається. „Звісно, розумію: кожен має вирушити в таку подорож за власним бажанням“. $lpt_HeOrShe благочестиво жестикулює, а тоді пересідає на приватний шатл, який $lpt_heOrShe найняв, щоб доправити $lpt_himOrHer та $lpt_hisOrHer супутників до святині."
+		},
+		"LPTendingOut": {
+			"options": "marketCmd_checkDebtContinue:Продовжити"
+		},
 		"#LPTcheckCompletionMarket": {
 			"options": "lpt_deliverContinue:Продовжити"
 		},
@@ -3913,6 +3951,18 @@
 		},
 		"LPTithePre": {
 			"text": "„Підкоріться й покайтеся! За десятину в $entity.LP_titheDGS кредитів вам можуть пробачити гріховне використання технологій. Опирайтеся — і лише священний вакуум Божий виявить до вас милість“.OR„Прислужнику Молоха! Навіть для вас спасіння ще можливе. Десятина в $entity.LP_titheDGS кредитів стане першим кроком на Шляху Людда. Відмовтеся від цієї покути — і вас чекає загибель, прокляті Люддом у наступному житті. Вибір за вами“."
+		},
+		"LPTitheCutComms": {
+			"options": "100:cutCommLink:Перервати зв'язок"
+		},
+		"LPTitheHasColonies": {
+			"options": "10:payMegaTithe:„Можливо, більша десятина допоможе домовитися про ширшу співпрацю“."
+		},
+		"LPTitheNormal": {
+			"options": "5:payTithe:Сплатити десятину"
+		},
+		"LPTithePay": {
+			"text": "„Мабуть, ваша душа ще не загубилася в машині“.OR„Воістину, рука Людда провадила вас“."
 		},
 		"customsInspectionConvStart": {
 			"text": "$PersonRank $personName на мить підводить погляд від $hisOrHer консолі. „Зачекайте, поки ми оглянемо ваш вантаж. Продовжимо розмову, коли сканування завершиться“.",
