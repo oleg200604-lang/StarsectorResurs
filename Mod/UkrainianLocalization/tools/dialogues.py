@@ -29,8 +29,9 @@ DIALOGUE_FILES = (
 )
 
 TOKEN_RE = re.compile(
-    r"\$[A-Za-z_][A-Za-z0-9_]*|%\d?\$?[-#+ 0,(]*\d*(?:\.\d+)?[sdfn]"
+    r"\$[A-Za-z_][A-Za-z0-9_]*(?:\.[a-z][A-Za-z0-9_]*)*|%\d?\$?[-#+ 0,(]*\d*(?:\.\d+)?[sdfn]"
 )
+CONTROL_MARKERS = ("OR", "INTERRUPT", "[MY_SERIAL]")
 
 
 def read_csv(path):
@@ -144,6 +145,14 @@ def build(src):
                             file_key, row_id, field, tokens(source), tokens(translated)
                         )
                     )
+                for marker in CONTROL_MARKERS:
+                    if source.count(marker) != translated.count(marker):
+                        errors.append(
+                            "{}:{}:{}: маркер {} змінено ({} != {})".format(
+                                file_key, row_id, field, marker,
+                                source.count(marker), translated.count(marker)
+                            )
+                        )
                 missing = sorted({char for char in translated if char not in "\r\n\t" and ord(char) not in charset})
                 if missing:
                     errors.append(
