@@ -2677,6 +2677,43 @@
 			"options": "contact_acceptNoText:Продовжити",
 			"text": "Коли щойно звільнений корабель приєднується до вашого флоту, ви разом із $personName переглядаєте звіт після операції. „Усе за планом“. $HeOrShe всміхається, мов старий пірат. „Колись треба буде повторити“."
 		},
+		"genericContactMissionReturn1": {
+			"text": "За короткий час ваш запит на зв'язок приймають."
+		},
+		"genericGreetingNeedClearance": {
+			"options": "0:cutCommLink:Перервати зв'язок",
+			"text": "За короткий час ваш запит на зв'язок приймають. „Перш ніж ми зможемо вести справи, владнайте питання з портовою адміністрацією та отримайте дозвіл на стикування“."
+		},
+		"genericGreetingNeedNoPatrols": {
+			"options": "0:cutCommLink:Перервати зв'язок",
+			"text": "За короткий час ваш запит на зв'язок приймають. $manOrWoman починає говорити, але тоді озирається за межі кадру й завершує виклик, лишаючи вас дивитися на перешкоди. Ви розумієте: щоб вести справи з цією особою, треба повернутися, не привертаючи уваги патрулів."
+		},
+		"genericGreetingNeedNoPatrolsUW": {
+			"options": "0:cutCommLink:Перервати зв'язок",
+			"text": "За короткий час ваш запит на зв'язок приймають. $manOrWoman починає говорити, але тоді озирається за межі кадру й завершує виклик, лишаючи вас дивитися на перешкоди. Ви розумієте: щоб вести справи з цією особою, треба повернутися, не привертаючи уваги патрулів."
+		},
+		"genericGreetingNeedTOff": {
+			"options": "0:cutCommLink:Перервати зв'язок",
+			"text": "За короткий час ваш запит на зв'язок приймають. $manOrWoman починає говорити, але тоді озирається за межі кадру й завершує виклик, лишаючи вас дивитися на перешкоди. Ви розумієте: щоб вести справи з цією особою, треба повернутися з вимкненим транспондером."
+		},
+		"generic_refuseToDealKnownInhospitable": {
+			"options": "0:cutCommLink:Перервати зв'язок"
+		},
+		"orbitalStorageInteractionCargo1": {
+			"options": "10:marketOpenCargo:Оглянути вантажні сховища"
+		},
+		"orbitalStorageInteractionCargo2": {
+			"options": "10:marketOpenCargo:Перемістити вантаж"
+		},
+		"orbitalStorageInteractionFleet1": {
+			"options": "11:marketOpenFleet:Оглянути корабельні доки"
+		},
+		"orbitalStorageInteractionFleet2": {
+			"options": "11:marketOpenFleet:Перемістити кораблі"
+		},
+		"orbitalStorageInteractionRefit": {
+			"options": "12:marketOpenRefit:Скористатися місцевими майстернями для переобладнання $shipOrFleet"
+		},
 		"MCBShowBounty": {
 			"options": "mcb_showIntel:Продовжити"
 		},
