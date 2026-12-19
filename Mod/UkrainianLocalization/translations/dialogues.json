@@ -1361,6 +1361,36 @@
 		},
 		"extrMissionReturn3": {
 			"text": "„Гарна робота, капітане“, — каже $faction $rank. „Мушу визнати, я не був цілком певен, що нам удасться безпечно вивезти агента. З люддитами ніколи не буває чесного бою“. $HeOrShe хитає $hisOrHer головою. „За розвідданими, наш агент допоможе викрити чимало осередків люддитських шпигунів. Подробиць не буде — ви знаєте, як це робиться. Не треба пояснювати, скільки життів ви врятували“."
+		},
+		"defaultBackConv": {
+			"text": "„Гаразд“, — каже $heOrShe.OR$HeOrShe киває.OR„Звісно“, — каже $heOrShe."
+		},
+		"defaultBackConvAristo": {
+			"text": "„Авжеж“, — каже $heOrShe.OR$HeOrShe цілком незворушно киває.OR„Саме так“, — каже $heOrShe.OR$HeOrShe спокійно махає $hisOrHer рукою: мовляв, продовжуйте, але без зайвої метушні.OR„Не варто довго затримуватися на одній темі“, — каже $heOrShe. „А то вона ще набридне“.OR$HeOrShe киває. „Ну, то що далі?“"
+		},
+		"defaultBackConvSpacer": {
+			"text": "„Ага“, — каже $heOrShe.OR„Ага“, — каже $heOrShe. „Канал вільний“."
+		},
+		"defaultBackConvSoldier": {
+			"text": "„Підтверджую“, — каже $heOrShe.OR„Зрозуміло“, — каже $heOrShe.OR$HeOrShe киває."
+		},
+		"defaultBackConvScientist": {
+			"text": "„Підтверджую“, — каже $heOrShe.OR„Що ще обговоримо?“OR$HeOrShe киває й на мить поглядає на інший дисплей."
+		},
+		"defaultBackConvBusiness": {
+			"text": "„Гаразд“, — каже $heOrShe й недовірливо дивиться на вас. „Може, обговоримо щось прибутковіше?“OR$HeOrShe ледь не хмуриться. „Мій час, знаєте, недешевий“.OR„Я міг би брати плату за кожну хвилину“, — бурмоче $heOrShe сам $himOrHerself під $hisOrHer подих.OR„Звісно“, — каже $heOrShe з ноткою сумніву."
+		},
+		"defaultBackConvOfficial": {
+			"text": "„Зрозуміло“, — каже $heOrShe.OR$HeOrShe киває.OR$HeOrShe хмуриться."
+		},
+		"defaultBackConvVillain": {
+			"text": "„Ясно“, — каже $heOrShe, застережливо дивлячись на вас.OR„Як забажаєте“, — зневажливо каже $heOrShe.OR$HeOrShe примружує $hisOrHer очі, спостерігаючи за вами.OR$HeOrShe повільно киває, пильно стежачи за вами."
+		},
+		"defaultBackConvFaithful": {
+			"text": "„Як забажаєте“, — каже $heOrShe.OR$HeOrShe киває, склавши руки."
+		},
+		"defaultBackConvPather": {
+			"text": "„Як забажаєте“, — каже $heOrShe.OR$HeOrShe киває, склавши руки."
 		}
 	},
 	"rules/askoniaCrisis2.csv": {}
