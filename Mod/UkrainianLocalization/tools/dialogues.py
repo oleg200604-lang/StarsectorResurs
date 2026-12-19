@@ -55,6 +55,9 @@ def tokens(text):
 
 def option_shape(text):
     """Повертає кількість option-записів за двокрапками."""
+    prioritized = re.findall(r"\d+:[A-Za-z][A-Za-z0-9_]*:", text)
+    if prioritized:
+        return len(prioritized)
     return len(re.findall(r"[A-Za-z][A-Za-z0-9_]*:", text))
 
 
